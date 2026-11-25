@@ -210,8 +210,48 @@
     {
       "title": "Clonal Hematopoiesis",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl/?limit=15&utm_campaign=pubmed-2&fc=20220608003622",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&utm_source=axios&v=2.20.1&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_medium=rss&ff=20261124031307&utm_campaign=pubmed-2",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_medium=rss&ff=20261125015007&fc=20220608003622&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&v=2.20.1.post6+d419cc9&utm_campaign=pubmed-2&utm_source=axios",
       "articles": [
+        {
+          "id": "pubmed:43076971",
+          "author": "Yaren Şahin",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) is an age-associated clonal state that increases the risk of myeloid neoplasia without implying inevitable leukemic transformation. Next-generation sequencing has revealed that otherwise healthy individuals may harbor leukemia-associated somatic mutations, particularly in epigenetic regulators such as DNMT3A, TET2, and ASXL1. Although most CHIP clones remain clinically stable, a subset acquires higher-risk features through mutation-specific...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43076971/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-24T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP)",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43075377",
+          "author": "Ming-Jie Jia",
+          "description": "Cardiovascular-kidney-metabolic (CKM) syndrome links metabolic dysfunction, chronic kidney disease, and cardiovascular disease, yet oncology commonly treats these conditions as separate comorbidities. This review examines CKM as a measurable component of the tumor host macroenvironment that may influence treatment tolerance and competing mortality. We integrate adipose, cardiorenal, and immune-metabolic pathways; clonal hematopoiesis is considered as a candidate link between inflammation,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43075377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-24T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cardiovascular-kidney-metabolic syndrome in the tumor host macroenvironment: organ crosstalk, treatment trajectories, and net clinical benefit",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43072700",
+          "author": "Jae-Hyun Kim",
+          "description": "CONCLUSION: In patients with paroxysmal AF, CHIP was associated with a 3.4-fold higher risk of documented AF progression. Exploratory mapping findings suggest a possible association between CH and advanced atrial substrate, warranting further validation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43072700/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal hematopoiesis of indeterminate potential and progression of paroxysmal atrial fibrillation",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43070543",
+          "author": "Lisa Shi",
+          "description": "CONCLUSION: Our case presents a notable example of a 67-year-old woman with a 46XX karyotype, demonstrating that VEXAS syndrome can manifest significantly even in the absence of constitutional or acquired monosomy X. However, the mechanisms driving the phenotypic manifestations in these female patients currently remain uncertain.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43070543/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "VEXAS Syndrome in a Woman with XX Karyotype",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43072700",
           "author": "Jae-Hyun Kim",
@@ -230,6 +270,36 @@
           "publishedOn": "2026-11-23T11:00:00.000Z",
           "wordCount": null,
           "title": "VEXAS Syndrome in a Woman with XX Karyotype",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43068791",
+          "author": "Amitabh C Pandey",
+          "description": "Cardiovascular disease remains the leading cause of morbidity and mortality worldwide, and substantial risk persists even with optimal preventive therapy. Cellular senescence is a state of growth arrest accompanied by a senescence-associated secretory phenotype (SASP) and has emerged as a candidate driver of vascular disease states. Recently, vascular smooth muscle cells (VSMCs) have moved from passive bystanders in vascular diseases, including atherosclerosis, to pivotal cells integral to many...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43068791/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-22T11:00:00.000Z",
+          "wordCount": null,
+          "title": "DNA barcoding and cellular senescence in atherosclerosis: Vascular smooth muscle cell lineage tracing and potential for future Senotherapeutics",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43068694",
+          "author": "Vijay Bhoopalan",
+          "description": "Hematopoiesis sustains lifelong blood-cell production through coordinated regulation of hematopoietic stem-cell (HSC) self-renewal and differentiation. Recent advances in single-cell profiling, lineage tracing, and molecular genomics have enabled revision of classical hierarchical models of blood production. For example, new data show that megakaryocyte (MK) differentiation can originate directly from the HSC compartment. This supports the existence of MK-biased HSC states that can fuel...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43068694/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-22T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Primed for Platelets? How Stem-Cell Bias Shapes Adaptive Platelet Production",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43067961",
+          "author": "Yusuke Inoue",
+          "description": "CONCLUSIONS: Although NCF-based classification stratified the prognosis of TP53-mutated NSCLC, this separation largely reflected TP53 VAF distribution rather than biologically distinct subgroups.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43067961/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-22T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinical Interpretation of Variants in CHIP-Associated Genes Detected Using Tumor-Only Comprehensive Genomic Profiling in NSCLC",
           "imageUrl": null
         },
         {
@@ -290,6 +360,46 @@
           "publishedOn": "2026-11-22T11:00:00.000Z",
           "wordCount": null,
           "title": "Clinical Interpretation of Variants in CHIP-Associated Genes Detected Using Tumor-Only Comprehensive Genomic Profiling in NSCLC",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43066990",
+          "author": "Mehmet Ali Erkurt",
+          "description": "Hematopoietic stem cell (HSC) mobilization and apheresis occupy a distinctive ethical position in transplantation medicine because healthy individuals undergo pharmacologic and procedural interventions without direct medical benefit. Granulocyte colony-stimulating factor (G-CSF)-mobilized peripheral blood stem cell (PBSC) collection has a reassuring safety record, yet acute toxicity, rare serious adverse events, procedural burden, and residual long-term uncertainty require donor welfare to...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43066990/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Ethical considerations in hematopoietic stem cell mobilization and apheresis: Balancing donor autonomy, safety and recipient benefit",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43066897",
+          "author": "Mohammad Tavakkoli Yaraki",
+          "description": "Liquid biopsy has developed rapidly over the past decade and now contributes to several defined areas of oncology practice. Here, we offer an expert opinion on the biological foundations, technological platforms, clinical evidence base, commercial ecosystem and market trajectory of blood-based cancer diagnostics as of mid-2026. We critically evaluate the four principal circulating analytes, cell-free DNA (cfDNA) and its tumour-shed fraction circulating tumour DNA (ctDNA), circulating tumour...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43066897/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Global Landscape of Liquid Biopsy Technology in Oncology: From Biological Foundations to Commercial and Clinical Frontiers",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43065877",
+          "author": "Hang Su",
+          "description": "Clonal hematopoiesis (CH) introduces a hematopoietic component into the molecular and immune landscape of solid tumors. Its interpretation depends on whether a variant is measured in blood, plasma or tumor tissue, which cells carry it, and when sampling occurs relative to treatment. Existing reviews have examined cancer-associated inflammation, therapy-related clonal selection and clinical outcomes; a less developed question is how these observations can be compared when they measure different...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43065877/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal hematopoiesis in solid tumors: mutant hematopoietic cells as a tumor-microenvironment component across source, lineage and treatment",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43065661",
+          "author": "Kensuke Ueno",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) raises cardiovascular risk, yet the size of a clone in blood does not by itself explain how that clone contributes to disease. We argue that selection acts not once but at three dissociable checkpoints: competition among hematopoietic stem cells, myeloid lineage output, and entry, niche occupancy and local proliferation in tissue. Blood variant allele frequency (VAF), the measurement on which the clinical literature rests, is the product of...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43065661/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Where the clone is selected: stage-specific selection from hematopoietic stem cells to plaque macrophages in clonal hematopoiesis",
           "imageUrl": null
         },
         {
@@ -370,6 +480,46 @@
           "publishedOn": "2026-11-21T11:00:00.000Z",
           "wordCount": null,
           "title": "Where the clone is selected: stage-specific selection from hematopoietic stem cells to plaque macrophages in clonal hematopoiesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43063594",
+          "author": "Amir Nasrollahizadeh",
+          "description": "CONCLUSIONS: The association between CH and AF may vary by clonal burden and hematologic cancer status. However, evidence remains limited and observational. Larger studies with standardized CH and AF definitions are needed to clarify clinical relevance.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43063594/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Association of Clonal Hematopoiesis Mutations With Incident Atrial Fibrillation: A Systematic Review and Meta-Analysis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43060322",
+          "author": "David Tang",
+          "description": "Mosaic chromosomal alterations (mCAs) have been extensively studied in cancer and clonal hematopoiesis but less so in healthy solid tissues. Here, we characterized mCAs in 19 tissues across 25 donors (aged 42-89+ years) by analyzing >200x whole-genome sequencing data generated by the Somatic Mosaicism across Human Tissues (SMaHT) Network. Across 722 tissue samples, we identified 1,008 autosomal mCAs >1 Mb in length and ubiquitous losses of sex chromosomes. Surprisingly, the highest levels of Y...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43060322/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Recurrent mitotic error and purifying selection shape chromosomal mosaicism across human tissues",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43060015",
+          "author": "Rachel Jaber Chehayeb",
+          "description": "CONCLUSIONS: Across cohorts, JAK-STAT signaling emerges as a convergent and potentially actionable axis in ICI myocarditis that is further amplified in CHIP carriers, supporting cytokine-guided risk stratification and JAK-STAT-directed immunosuppression as testable strategies.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43060015/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cytokine Signatures of Immune Checkpoint Inhibitor Myocarditis and the Modifying Role of Clonal Hematopoiesis: A Machine-Learning and Multi-Omics Study",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43059963",
+          "author": "Shahinaz M Gadalla",
+          "description": "CONCLUSIONS: GS-BMT establishes a large genomic platform aiming to improve individualized risk prediction, donor selection, and precision medicine in HCT.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43059963/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Genomic Studies in Blood and Marrow Transplantation (GS-BMT): An NCI-CIBMTR genomic medicine initiative in hematopoietic cell transplantation",
           "imageUrl": null
         },
         {
@@ -8511,164 +8661,44 @@
           "wordCount": null,
           "title": "Rates of Lipoprotein(a) Oxidation Accelerate at Elevated Levels and Attenuate With Atorvastatin Active Metabolites Compared With Other Statins",
           "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261004000818&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261002233831&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261001235335&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260930235647&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795008",
-          "author": "Rajan Yadav",
-          "description": "Complete surgical resection remains the cornerstone of curative therapy for early-stage non-small-cell lung cancer (NSCLC), yet a substantial proportion of patients relapse despite a macroscopically complete operation and negative conventional staging. This residual risk reflects micrometastatic disease that is below the resolution of computed tomography and that current clinicopathologic risk factors only coarsely predict. Circulating tumor DNA (ctDNA) provides a direct, blood-based readout of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795008/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260930235647&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Tumor DNA-Based Molecular Residual Disease in Early-Stage Non-Small-Cell Lung Cancer: Biology, Assays, and the Path Toward MRD-Guided Care",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42794438",
-          "author": "Valentina Giudice",
-          "description": "Allogeneic hematopoietic stem cell transplantation (HSCT) serves as a critical model for investigating clonal dynamics, as hematopoietic reconstitution occurs amidst significant proliferative stress and immune-mediated pressures. This study utilized longitudinal next-generation sequencing of a 30-gene panel to track clonal evolution in 20 patients and their matched-related or haploidentical donors. The findings revealed that post-transplant hematopoiesis is frequently driven by donor-derived...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42794438/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260930235647&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Dynamics After Allogeneic Hematopoietic Stem Cell Transplantation from Related Donors: A Case Series",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929234859&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795008",
-          "author": "Rajan Yadav",
-          "description": "Complete surgical resection remains the cornerstone of curative therapy for early-stage non-small-cell lung cancer (NSCLC), yet a substantial proportion of patients relapse despite a macroscopically complete operation and negative conventional staging. This residual risk reflects micrometastatic disease that is below the resolution of computed tomography and that current clinicopathologic risk factors only coarsely predict. Circulating tumor DNA (ctDNA) provides a direct, blood-based readout of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795008/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929234859&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Tumor DNA-Based Molecular Residual Disease in Early-Stage Non-Small-Cell Lung Cancer: Biology, Assays, and the Path Toward MRD-Guided Care",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42794438",
-          "author": "Valentina Giudice",
-          "description": "Allogeneic hematopoietic stem cell transplantation (HSCT) serves as a critical model for investigating clonal dynamics, as hematopoietic reconstitution occurs amidst significant proliferative stress and immune-mediated pressures. This study utilized longitudinal next-generation sequencing of a 30-gene panel to track clonal evolution in 20 patients and their matched-related or haploidentical donors. The findings revealed that post-transplant hematopoiesis is frequently driven by donor-derived...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42794438/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929234859&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Dynamics After Allogeneic Hematopoietic Stem Cell Transplantation from Related Donors: A Case Series",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929000150&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795008",
-          "author": "Rajan Yadav",
-          "description": "Complete surgical resection remains the cornerstone of curative therapy for early-stage non-small-cell lung cancer (NSCLC), yet a substantial proportion of patients relapse despite a macroscopically complete operation and negative conventional staging. This residual risk reflects micrometastatic disease that is below the resolution of computed tomography and that current clinicopathologic risk factors only coarsely predict. Circulating tumor DNA (ctDNA) provides a direct, blood-based readout of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795008/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929000150&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Tumor DNA-Based Molecular Residual Disease in Early-Stage Non-Small-Cell Lung Cancer: Biology, Assays, and the Path Toward MRD-Guided Care",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42794438",
-          "author": "Valentina Giudice",
-          "description": "Allogeneic hematopoietic stem cell transplantation (HSCT) serves as a critical model for investigating clonal dynamics, as hematopoietic reconstitution occurs amidst significant proliferative stress and immune-mediated pressures. This study utilized longitudinal next-generation sequencing of a 30-gene panel to track clonal evolution in 20 patients and their matched-related or haploidentical donors. The findings revealed that post-transplant hematopoiesis is frequently driven by donor-derived...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42794438/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260929000150&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Dynamics After Allogeneic Hematopoietic Stem Cell Transplantation from Related Donors: A Case Series",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795377",
-          "author": "Kitty Inzunza-Esparza",
-          "description": "Coronary heart disease represents a great economic expense, especially coronary artery calcification (CAC), which is associated with worse clinical outcomes and increased technical complexity of percutaneous coronary intervention. Red cell distribution width (RDW) is a marker of dysregulated erythropoiesis associated with inflammation and iron accumulation in macrophages that is mediated by hepcidin. Research has indicated that higher RDW levels are linked to an increased risk of adverse...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795377/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260927232600&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": 529,
-          "title": "Red Blood Cell Distribution Width Is a Biomarker of Red Cell Dysfunction Associated with Inflammation, Macrophage Polarization, and Coronary Artery Calcification: A Prognostic Marker in Cardiovascular Disease and a Potential Target for Anti-Cytokine Therapy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42795008",
-          "author": "Rajan Yadav",
-          "description": "Complete surgical resection remains the cornerstone of curative therapy for early-stage non-small-cell lung cancer (NSCLC), yet a substantial proportion of patients relapse despite a macroscopically complete operation and negative conventional staging. This residual risk reflects micrometastatic disease that is below the resolution of computed tomography and that current clinicopathologic risk factors only coarsely predict. Circulating tumor DNA (ctDNA) provides a direct, blood-based readout of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42795008/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260927232600&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": 529,
-          "title": "Circulating Tumor DNA-Based Molecular Residual Disease in Early-Stage Non-Small-Cell Lung Cancer: Biology, Assays, and the Path Toward MRD-Guided Care",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42794438",
-          "author": "Valentina Giudice",
-          "description": "Allogeneic hematopoietic stem cell transplantation (HSCT) serves as a critical model for investigating clonal dynamics, as hematopoietic reconstitution occurs amidst significant proliferative stress and immune-mediated pressures. This study utilized longitudinal next-generation sequencing of a 30-gene panel to track clonal evolution in 20 patients and their matched-related or haploidentical donors. The findings revealed that post-transplant hematopoiesis is frequently driven by donor-derived...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42794438/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20260927232600&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": 529,
-          "title": "Clonal Dynamics After Allogeneic Hematopoietic Stem Cell Transplantation from Related Donors: A Case Series",
-          "imageUrl": null
         }
       ]
     },
     {
       "title": "#cancer#tumor#evolution#somatic",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs/?limit=15&utm_campaign=pubmed-2&fc=20220608010801",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_campaign=pubmed-2&utm_medium=rss&v=2.20.1&utm_source=axios&ff=20261124031307&fc=20220608010801",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&utm_medium=rss&utm_campaign=pubmed-2&v=2.20.1.post6+d419cc9&utm_source=axios",
       "articles": [
+        {
+          "id": "pubmed:43076971",
+          "author": "Yaren Şahin",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) is an age-associated clonal state that increases the risk of myeloid neoplasia without implying inevitable leukemic transformation. Next-generation sequencing has revealed that otherwise healthy individuals may harbor leukemia-associated somatic mutations, particularly in epigenetic regulators such as DNMT3A, TET2, and ASXL1. Although most CHIP clones remain clinically stable, a subset acquires higher-risk features through mutation-specific...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43076971/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-24T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP)",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43070797",
+          "author": "Jie Zhou",
+          "description": "Positive selection of somatic mutations is a driving force for cancer progression. Growing evidence shows that the emergence of a driver mutation in a tumor sample depends on individual-specific contexts, for example environmental exposures or the germline genetic background. Mutations in a driver gene could potentially bring different growth advantages in different contexts, resulting in differential selection of genes in varying contexts. Identifying which contexts modulate selection strength...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43070797/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "DiffDriver Detects Context-Associated Selection of Cancer Driver Genes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43070432",
+          "author": "Dan Tomomasa",
+          "description": "Germline RAC2 variants cause lymphocyte and/or neutrophil dysfunction, depending on the affected residue. Similar to other inborn errors of immunity, individuals carrying these variants may be predisposed to malignancy; however, the underlying mechanisms remain unclear. To investigate the mechanisms underlying lymphomagenesis in patients with germline RAC2 variants, we performed tumor genomic analyses in three patients from two kindreds carrying novel germline RAC2 variants (p.I21N and p.T58I)....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43070432/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Novel germline RAC2 variants associated with B-cell lymphoma",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43070797",
           "author": "Jie Zhou",
@@ -8687,6 +8717,16 @@
           "publishedOn": "2026-11-23T11:00:00.000Z",
           "wordCount": null,
           "title": "Novel germline RAC2 variants associated with B-cell lymphoma",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43061194",
+          "author": "Moawiah M Naffaa",
+          "description": "Somatic mutation generation is fundamental to cancer initiation, progression, heterogeneity, and treatment resistance, yet mutagenic capacity is often interpreted primarily through constitutive defects in DNA replication and genome-maintenance pathways. Emerging evidence indicates that the probability, rate, and spectrum of newly acquired mutations can also vary with cellular physiology and environmental context. This Review examines metabolic and mitochondrial alterations, oncogenic replication...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43061194/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Dynamic mutator states in cancer",
           "imageUrl": null
         },
         {
@@ -8727,6 +8767,16 @@
           "publishedOn": "2026-11-20T11:00:00.000Z",
           "wordCount": null,
           "title": "Dynamic mutator states in cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43056911",
+          "author": "Yuantao Zhang",
+          "description": "Anticancer therapy exerts sustained evolutionary pressure on residual tumors and normal tissues, contributing to acquired resistance, therapy-related myeloid neoplasms, and subsequent malignancies. This review examines mutation generation and clonal selection as distinct but interacting processes through which treatment shapes somatic evolution. We discuss direct genotoxic mutagenesis, adaptive mutability in drug-tolerant persister cells, and the selection of pre-existing or newly emerging...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43056911/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-19T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Therapy-driven evolution across tumor and host: linking resistance, clonal hematopoiesis, and long-term treatment consequences",
           "imageUrl": null
         },
         {
@@ -8777,6 +8827,16 @@
           "publishedOn": "2026-11-19T11:00:00.000Z",
           "wordCount": null,
           "title": "Therapy-driven evolution across tumor and host: linking resistance, clonal hematopoiesis, and long-term treatment consequences",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43051585",
+          "author": "Robert D Morgan",
+          "description": "Low-coverage whole-genome sequencing offers a scalable approach to homologous recombination deficiency (HRD) testing in ovarian cancer. This multi-centre study describes the real-world implementation of one such assay, SeqOne SomaHRD, across four European laboratories between 9 January 2023 and 1 October 2025. Tumours were classified as HRD-positive if they had a Genomic Instability score (GIS) of ≥0.50 (GIS-high) and/or a pathogenic BRCA1/2 variant. GIS was generated from two bioinformatically...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43051585/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-18T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Multi-centre implementation of a low-coverage whole-genome test for detecting homologous recombination deficiency in ovarian cancer",
           "imageUrl": null
         },
         {
@@ -8837,6 +8897,36 @@
           "publishedOn": "2026-11-18T11:00:00.000Z",
           "wordCount": null,
           "title": "Multi-centre implementation of a low-coverage whole-genome test for detecting homologous recombination deficiency in ovarian cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43025097",
+          "author": "Jesús Yaringaño",
+          "description": "Poly(ADP-ribose) polymerase inhibitors (PARPi) have established synthetic lethality as a clinically validated therapeutic strategy in breast cancer. Olaparib and talazoparib improve outcomes in HER2-negative metastatic disease among patients with germline BRCA1/2 pathogenic variants, while adjuvant olaparib reduces recurrence and mortality in high-risk, HER2-negative early breast cancer. However, their clinical utility remains constrained by acquired resistance, hematologic toxicity, and...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43025097/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-13T11:00:00.000Z",
+          "wordCount": null,
+          "title": "PARP inhibitors in breast cancer: From DNA repair targeting to next-generation precision therapeutics",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43022167",
+          "author": "Avik Basu",
+          "description": "Bone marrow failure syndromes comprise a heterogeneous group of disorders characterized by impaired hematopoiesis, peripheral blood cytopenias, and variable risks of clonal evolution and malignant transformation. Advances in molecular genetics and next-generation sequencing have improved understanding of the mechanisms underlying inherited bone marrow failure syndromes (IBMFS) and acquired aplastic anaemia (AA). Although these disorders arise from distinct pathogenic mechanisms, they share...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43022167/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-13T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal Evolution of Aplastic Anaemia and Inherited Bone Marrow Failure Syndromes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43022117",
+          "author": "Gurmeet Singh",
+          "description": "Acquired aplastic anaemia (aAA) is a rare but potentially life-threatening bone marrow failure syndrome defined by peripheral pancytopenia and hypocellular marrow. It arises from the interplay of multiple pathogenic processes: immune-mediated destruction of hematopoietic stem and progenitor cells (HSPCs), intrinsic stem cell vulnerabilities, telomere dysregulation, clonal haematopoiesis, paroxysmal nocturnal haemoglobinuria (PNH) clones, and disruption of the bone marrow microenvironment. The...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43022117/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-13T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Pathophysiology of Acquired Aplastic Anaemia",
           "imageUrl": null
         },
         {
@@ -9163,6 +9253,26 @@
           "id": "pubmed:43019806",
           "author": "A Yaacov",
           "description": "The APOBEC3 family of cytidine deaminases, originally evolved for antiviral defense, functions as a potent source of somatic mutations in human malignancies. Although the genomic footprints of APOBEC3 were deciphered over a decade ago with characteristic mutational signatures (single-base substitution [SBS]2 and SBS13), their clinical significance is only now becoming apparent, shifting from a descriptive hallmark of mutagenesis to a potential predictor of therapy outcomes. Emerging evidence...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43019806/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "APOBEC3-mediated therapy resistance and immunogenicity in solid tumors: from genomic scars to therapeutic vulnerabilities",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43015964",
+          "author": "Yuhui Sun",
+          "description": "Conventional tissue biopsy remains the clinical standard for diagnosing many cancers, but it provides only a spatially restricted and temporally limited view of disease. Cell-free DNA (cfDNA) is a minimally invasive source of molecular information that may reflect temporal changes in tissue injury, clonal evolution, and epigenetic remodeling. This review distinguishes early tumorigenesis, premalignant states, preinvasive disease, and early-stage cancer, and examines how mutational profiling,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43015964/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Tracking Tumorigenesis Through Cell-Free DNA Analysis: From Premalignant Evolution to Multimodal Surveillance and Early Detection",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43019806",
+          "author": "A Yaacov",
+          "description": "The APOBEC3 family of cytidine deaminases, originally evolved for antiviral defense, functions as a potent source of somatic mutations in human malignancies. Although the genomic footprints of APOBEC3 were deciphered over a decade ago with characteristic mutational signatures (single-base substitution [SBS]2 and SBS13), their clinical significance is only now becoming apparent, shifting from a descriptive hallmark of mutagenesis to a potential predictor of therapy outcomes. Emerging evidence...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43019806/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261124031307&v=2.20.1",
           "publishedOn": "2026-11-12T11:00:00.000Z",
           "wordCount": null,
@@ -9403,6 +9513,16 @@
           "id": "pubmed:42994556",
           "author": "Salvatore Chirumbolo",
           "description": "Cancer has historically been interpreted predominantly through the somatic mutation theory, which emphasizes mutation accumulation, clonal selection, and evolutionary adaptation. However, this mutation-centered interpretation is increasingly being reconsidered in light of alternative frameworks emphasizing tissue organization, epigenetic regulation, metabolic dysfunction, and systems-level processes. Although genetic alterations remain central to many cancers, they may not provide a sufficient...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/42994556/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-06T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cancer as an informational attractor transition. A Prigoginian Informational Dissipation (PID) hypothesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:42994556",
+          "author": "Salvatore Chirumbolo",
+          "description": "Cancer has historically been interpreted predominantly through the somatic mutation theory, which emphasizes mutation accumulation, clonal selection, and evolutionary adaptation. However, this mutation-centered interpretation is increasingly being reconsidered in light of alternative frameworks emphasizing tissue organization, epigenetic regulation, metabolic dysfunction, and systems-level processes. Although genetic alterations remain central to many cancers, they may not provide a sufficient...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/42994556/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261124031307&v=2.20.1",
           "publishedOn": "2026-11-06T11:00:00.000Z",
           "wordCount": null,
@@ -9567,6 +9687,16 @@
           "publishedOn": "2026-11-06T11:00:00.000Z",
           "wordCount": null,
           "title": "Cancer as an Informational Attractor Transition. A Prigoginian Informational Dissipation (PID) Hypothesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:42974638",
+          "author": "Louxun Sun",
+          "description": "Liver involvement in ovarian cancer is often treated as a single clinical entity, although liver-surface implants and parenchymal deposits occupy different anatomical settings and may not share the same molecular history. Primary-tumor profiling is informative, but can miss lesion-specific evolution, treatment-associated cell states, and microenvironmental structure. This Mini Review examines how germline susceptibility, somatic change, spatial biology, and artificial intelligence might be...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/42974638/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-03T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Artificial intelligence assisted genomic profiling of ovarian cancer liver metastases",
           "imageUrl": null
         },
         {
@@ -9783,6 +9913,16 @@
           "id": "pubmed:42972248",
           "author": "Marina Masliakova",
           "description": "CONCLUSIONS: TruncalFlow enables robust and automated identification of truncal mutations from tumor sequencing data, supporting accurate clonality assessment across cancer types. By facilitating scalable extraction of both driver and non-driver truncal variants, it provides a practical framework linking tumor evolution analysis to translational and liquid biopsy applications.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/42972248/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-02T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Integrative benchmarking and automation of clonal reconstruction of somatic mutations in single-sample tumor genome analysis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:42972248",
+          "author": "Marina Masliakova",
+          "description": "CONCLUSIONS: TruncalFlow enables robust and automated identification of truncal mutations from tumor sequencing data, supporting accurate clonality assessment across cancer types. By facilitating scalable extraction of both driver and non-driver truncal variants, it provides a practical framework linking tumor evolution analysis to translational and liquid biopsy applications.",
           "link": "https://pubmed.ncbi.nlm.nih.gov/42972248/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261124031307&v=2.20.1",
           "publishedOn": "2026-11-02T11:00:00.000Z",
           "wordCount": null,
@@ -9987,6 +10127,16 @@
           "publishedOn": "2026-11-02T11:00:00.000Z",
           "wordCount": null,
           "title": "Integrative benchmarking and automation of clonal reconstruction of somatic mutations in single-sample tumor genome analysis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:42962806",
+          "author": "Yulong Fu",
+          "description": "Myeloproliferative neoplasms (MPNs) are clonal hematologic malignancies driven by somatic mutations in JAK2, CALR, or MPL, yet exhibit substantial biological and clinical heterogeneity. Early insights into MPN clonal architecture were derived from single-cell-derived colony assays, which enabled reconstruction of mutation timing and order but were limited by low throughput and ex vivo conditions. Advances in single-cell omics technologies have transformed MPN research by enabling high-resolution...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/42962806/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261125015007&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-10-30T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Advances in myeloproliferative neoplasms by single-cell omics studies",
           "imageUrl": null
         },
         {
@@ -15037,316 +15187,6 @@
           "publishedOn": "2026-09-27T10:00:00.000Z",
           "wordCount": null,
           "title": "CALR-mutated myeloproliferative neoplasms: Refining molecular risk beyond the driver",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261027234933&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": 532,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261010234635&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261010000923&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261009002404&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261008001910&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261007000652&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261006004049&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261004235259&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261004000818&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261002233831&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261001235335&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20260930235647&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20260929234859&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20260929000150&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42793013",
-          "author": "Eliezer Kopf",
-          "description": "BACKGROUND/OBJECTIVES: Retinoic acid receptor γ (RARγ), encoded by RARG, is increasingly recognized as a cancer-associated regulator through aberrant expression in multiple solid tumors and recurrent gene rearrangements in acute myeloid leukemia. While the oncogenic relevance of RARγ is well established, the potential involvement of its N-terminal activation function-1 (AF1) domain in human cancer remains poorly characterized. Previous biochemical studies demonstrated that phosphorylation of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42793013/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20260927232600&v=2.20.1",
-          "publishedOn": "2026-09-26T10:00:00.000Z",
-          "wordCount": 529,
-          "title": "Rare Cancer-Associated Mutations May Affect the AF1 Phosphoregulatory Domain of RARgamma",
           "imageUrl": null
         }
       ]
