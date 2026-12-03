@@ -210,8 +210,48 @@
     {
       "title": "Clonal Hematopoiesis",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl/?limit=15&utm_campaign=pubmed-2&fc=20220608003622",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&utm_medium=rss&utm_source=axios&ff=20261202145602&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&v=2.20.1.post6+d419cc9",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&ff=20261203183354&v=2.20.1.post6+d419cc9&utm_campaign=pubmed-2&utm_source=axios&utm_medium=rss&fc=20220608003622",
       "articles": [
+        {
+          "id": "pubmed:43130393",
+          "author": "Flavia Carriero",
+          "description": "CONCLUSIONS: Molecular stratification identified different patterns of BM immune-regulatory associations in low-risk MDS. These exploratory findings do not establish mutation-specific mechanisms and require validation in larger cohorts.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43130393/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-03T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Spliceosome Mutations Are Associated With Distinct Immune Regulatory Networks in the Bone Marrow of Low-Risk Myelodysplastic Syndromes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43123623",
+          "author": "Hans Carl Hasselbalch",
+          "description": "Polycythemia vera (PV) and essential thrombocythemia (ET) carry substantial residual arterial thrombotic risk despite guideline-directed cytoreduction and antiplatelet therapy. Colchicine, an inexpensive NLRP3-inflammasome-targeting drug with established cardiovascular benefit in the COLCOT and LoDoCo2 trials, offers a mechanistically distinct add-on approach to this residual risk. Exploratory substudies of these trials also suggested attenuated clonal hematopoiesis (CH) with colchicine, most...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43123623/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-02T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Colchicine in the Treatment of Polycythemia Vera and Related Neoplasms: Rationales and Perspectives",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43123392",
+          "author": "Megan A Evans",
+          "description": "PURPOSE OF REVIEW: Inflammation plays a key role in the pathophysiology of heart failure (HF). However, substantial interindividual heterogeneity in the inflammatory pathways contributing to HF has made the development of effective anti-inflammatory therapies challenging. Clonal hematopoiesis (CH) has emerged as a novel inflammatory mechanism that may contribute to HF and account for some of the immune heterogeneity that has been observed among individuals with HF. Here we explore the idea that...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43123392/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-02T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal Hematopoiesis and Heart Failure",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43121924",
+          "author": "Jingwen Qin",
+          "description": "Pure red cell aplasia (PRCA) is a clinically important manifestation of T-cell large granular lymphocytic leukemia (T-LGLL), yet severe erythroid failure may occur when the circulating clone is small and conventional leukemic thresholds are not met. We review evidence suggesting possible biological links among reactive cytotoxic T-cell expansion, T-cell clones of uncertain significance, low-burden clonal disease, and overt T-LGLL, with PRCA highlighting the clinical significance of clonal T-cell...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43121924/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-02T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal T-cell-mediated erythroid failure: redefining pure red cell aplasia across the T-cell large granular lymphocytic leukemia spectrum",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43121924",
           "author": "Jingwen Qin",
@@ -220,6 +260,36 @@
           "publishedOn": "2026-12-02T11:00:00.000Z",
           "wordCount": null,
           "title": "Clonal T-cell-mediated erythroid failure: redefining pure red cell aplasia across the T-cell large granular lymphocytic leukemia spectrum",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115800",
+          "author": "Sihui Huang",
+          "description": "CONCLUSION: Temporal association should not be equated with causation. Prospective denominator-based cohorts, matched comparators, paired biospecimens, integration-site mapping, and single-cell lineage reconstruction are needed to distinguish background risk, treatment-associated clonal selection, and true product-related oncogenesis.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115800/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Second primary malignancies after CAR T-cell therapy: causal attribution, clonal evolution, and risk-adapted surveillance",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115133",
+          "author": "Yijun Lin",
+          "description": "CONCLUSIONS: CHIP is independently associated with incident CVD in patients with MASLD. These findings support prospective evaluation of CHIP-informed cardiovascular risk stratification in this population.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115133/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal haematopoiesis of indeterminate potential and incident cardiovascular disease in individuals with MASLD",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43114382",
+          "author": "YunLong Yang",
+          "description": "CONCLUSIONS: The most defensible near-term clinical use of CH-aware practice is origin-aware molecular interpretation rather than CH-guided treatment. Transparent reporting, explicit preservation of indeterminate classifications, prospective evaluation of paired-specimen workflows, and genotype-resolved studies are needed to advance host biomarker development without exceeding the maturity of the evidence.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43114382/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal hematopoiesis in solid-tumor precision oncology: an intended-use framework for variant-origin assessment, host biomarker evaluation, and intervention boundaries",
           "imageUrl": null
         },
         {
@@ -270,6 +340,76 @@
           "publishedOn": "2026-12-01T11:00:00.000Z",
           "wordCount": null,
           "title": "Clonal hematopoiesis in solid-tumor precision oncology: an intended-use framework for variant-origin assessment, host biomarker evaluation, and intervention boundaries",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43111995",
+          "author": "Romain Loyaux",
+          "description": "CONCLUSIONS: Patients with NETs have a high prevalence of CHIP, which is further increased following exposure to PRRT, particularly through the enrichment of DDR gene mutations. Further studies are needed to determine which patients are at highest risk of hematologic complications following PRRT and may benefit from closer monitoring.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43111995/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "High prevalence of DNA damage repair Clonal hematopoiesis after 177177Lu-DOTA-TATE peptide receptor radionuclide therapy for advanced digestive Neuroendocrine tumors",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43111479",
+          "author": "Takeshi Kondo",
+          "description": "ASXL1 is an epigenetic regulator frequently mutated in myeloid malignancies and clonal hematopoiesis. In chronic myeloid leukemia (CML), BCR::ABL1 is the disease-defining driver, whereas additional genetic abnormalities, particularly ASXL1 mutations, can modify disease biology and treatment response. Recent studies have shown that ASXL1 mutations at diagnosis are associated with inferior molecular response, reduced failure-free survival, and an increased risk of treatment-emergent BCR::ABL1...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43111479/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "ASXL1 mutations in chronic myeloid leukemia: biological and clinical perspectives",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43110250",
+          "author": "Hannah Wapenaar",
+          "description": "DNMT3A is a de novo DNA methyltransferase whose recruitment to chromatin regulates its function. Missense mutations within the chromatin-binding PWWP domain are associated with diverse human disorders, yet the biochemical properties of many of these variants remain poorly characterised. Here we use a systematic biochemical approach to characterise 19 clinically reported mutations in the PWWP domain of DNMT3A that are associated with Heyn-Sproul-Jackson syndrome (HESJAS), paraganglioma (PG) and...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43110250/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Disease mutations in the PWWP domain of DNMT3A biochemically affect nucleosome and DNA engagement through multiple mechanisms",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43109833",
+          "author": "José Luis Martin-Ventura",
+          "description": "Vascular ageing is a complex biological process that contributes independently to the development of cardiovascular diseases, including atherosclerosis, aneurysms and hypertension. Beyond chronological age, vascular age emerges as an important determinant of cardiovascular risk. Multiple interrelated mechanisms, such as endothelial dysfunction, mitochondrial dysfunction, proteostasis loss, genomic instability, epigenetic alterations, cellular senescence, chronic inflammation associated with...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43109833/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43109621",
+          "author": "Laila Barakat Norford",
+          "description": "With aging, fitness-increasing somatic mutations acquired by hematopoietic stem cells lead to clonal expansion, a process called clonal hematopoiesis. Concomitantly, other alterations in the stem cell compartment influence clonal trajectories. Here, we review the factors that shape the clonal landscape of hematopoietic stem cells over the lifespan and contribute to clonal hematopoiesis and progression into blood cancers. We focus on the intrinsic mechanisms of fitness conferred by...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43109621/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The clonal landscape of human hematopoiesis throughout life",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43109201",
+          "author": "Ranran Wang",
+          "description": "CONCLUSIONS: Hematopoietic JAK2^(VF) CH aggravates acute photothrombotic stroke in hypercholesterolemic mice, and intervention studies implicate extracellular chromatin and IL-1 signaling in this response. The human proteomic signature provides exploratory translational concordance. Together, the findings support further investigation of extracellular chromatin degradation and IL-1 blockade as potential therapeutic approaches for acute ischemic stroke in individuals with JAK2^(VF) CH.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43109201/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Jak2(VF)Clonal Hematopoiesis Worsens Ischemic Stroke Via NETs and Inflammasomes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43108536",
+          "author": "José Manuel Moreno-Mirón",
+          "description": "BACKGROUND: The gastro-intestinal microbiota is a key regulator of systemic immunity and inflammatory tone and it contributes to normal haematopoiesis through microbial metabolites, barrier integrity, and host-microbe immune signalling. Disruption of this has been increasingly linked to the development, clinical course, and treatment-related complications of haematological disorders, including clonal haematopoiesis of indeterminate potential (CHIP), leukaemias, and plasma cell neoplasms (PCNs).",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43108536/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Gastro-Intestinal Microbiota in Haematology",
           "imageUrl": null
         },
         {
@@ -410,6 +550,16 @@
           "publishedOn": "2026-11-30T11:00:00.000Z",
           "wordCount": null,
           "title": "The Gastro-Intestinal Microbiota in Haematology",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43106883",
+          "author": "Valerio Gristina",
+          "description": "Liquid biopsy (LBx) has rapidly emerged as a fundamental tool in precision oncology, enabling the minimally invasive molecular characterization of solid tumors through the analysis of circulating tumor-derived analytes, particularly circulating tumor DNA (ctDNA). Over the past decade, ctDNA testing has progressively entered routine clinical practice, providing clinically actionable information for treatment selection, resistance monitoring, and longitudinal disease assessment across multiple...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43106883/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-29T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Molecular testing of solid tumors using liquid biopsy: a position paper of Italian Scientific Societies",
           "imageUrl": null
         },
         {
@@ -8271,234 +8421,34 @@
           "wordCount": null,
           "title": "Loss of transcriptional factor Zbtb33 fails to induce clonal hematopoiesis in mice but plays a role in tumor growth",
           "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010234635&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010234635&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010234635&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010000923&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010000923&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261010000923&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261009002404&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261009002404&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261009002404&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261008001910&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261008001910&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261008001910&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261007000652&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261007000652&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261007000652&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42832396",
-          "author": "Xiaoming Zhong",
-          "description": "The bispecific CD19/CD3 T-cell engaging antibody blinatumomab is efficacious in front-line therapy in B-cell acute lymphoblastic leukemia (B-ALL) but the biological determinants of response and resistance are incompletely understood. To examine the genomic determinants of outcome, we analyzed genomic and clinical data of 569 adults registered to the ECOG-ACRIN E1910 study of blinatumomab in BCR::ABL1-negative B-ALL (ClinicalTrials.gov NCT02003222). We identified 23 molecular subtypes including...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42832396/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261006004049&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia - the ECOG-ACRIN E1910 study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831768",
-          "author": "Nieves Garcia-Gisbert",
-          "description": "Clonal haematopoiesis (CH) is characterized by the age-associated expansion of mutant haematopoietic clones. How these clones expand, interact with the niche, and maintain a competitive advantage remains poorly understood. In a recent study published in Nature Cell Biology, Mistry and colleagues uncover that senescence in the bone marrow stromal microenvironment is a key contributor to the clonal growth of haematopoietic stem and progenitor cells (HSPCs) carrying CH mutations. Using mouse models...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831768/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261006004049&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Getting comfortable: clonal haematopoiesis creates a senescent niche for expansion",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42831067",
-          "author": "Elena Streck",
-          "description": "CONCLUSIONS: TET2 mutations are associated with peripheral bypass graft occlusion and may represent a novel biomarker for graft failure risk. These findings require validation in larger prospective studies.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42831067/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261006004049&v=2.20.1",
-          "publishedOn": "2026-10-05T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET 2-mutant clonal hematopoiesis is associated with peripheral bypass graft occlusion: A multicenter retrospective cohort pilot study",
-          "imageUrl": null
         }
       ]
     },
     {
       "title": "#cancer#tumor#evolution#somatic",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs/?limit=15&utm_campaign=pubmed-2&fc=20220608010801",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&utm_source=axios&v=2.20.1.post6+d419cc9&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_medium=rss&ff=20261202145602&utm_campaign=pubmed-2",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&v=2.20.1.post6+d419cc9&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&ff=20261203183354&utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&fc=20220608010801",
       "articles": [
+        {
+          "id": "pubmed:43120055",
+          "author": "Rebecca L Eccles",
+          "description": "Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Challenges posed by extrachromosomal DNA in cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115461",
+          "author": "Rabeya Sultana Badhon",
+          "description": "CONCLUSIONS: Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115461/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43120055",
           "author": "Rebecca L Eccles",
@@ -8527,6 +8477,36 @@
           "publishedOn": "2026-12-01T11:00:00.000Z",
           "wordCount": null,
           "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113998",
+          "author": "Naipeng Hou",
+          "description": "Precision oncology increasingly requires large-animal models that enable spatially and temporally controlled tumor initiation, accommodate complex and evolving mutational landscapes, and remain economically scalable. Here, we develop Editable-Oncopig (EOpig), a heritable, ready-to-use tumor pig platform that integrates conditional oncogenic activation with iterative in vivo somatic genome editing. We engineered a Cre-inducible, all-in-one knock-in cassette encoding...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113998/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113422",
+          "author": "Chien-Hung Shih",
+          "description": "CONCLUSION: These findings suggest that serial ctDNA profiling can capture the molecular evolution of mCRPC under therapeutic pressure, providing a framework for early identification of resistance mechanisms and composite biomarker-based risk stratification. Prospective validation in larger, independent cohorts is required before clinical implementation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113422/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Longitudinal Somatic Mutational Dynamics in ctDNA From Patients With Metastatic Castration-Resistant Prostate Cancer Receiving Androgen Receptor-Directed Therapy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43111270",
+          "author": "Wei Zhao",
+          "description": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43111270/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx",
           "imageUrl": null
         },
         {
@@ -8593,6 +8573,16 @@
           "id": "pubmed:43100547",
           "author": "Srinivas Rajagopalan",
           "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-27T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43100547",
+          "author": "Srinivas Rajagopalan",
+          "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261202145602&v=2.20.1.post6+d419cc9",
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
@@ -8637,6 +8627,46 @@
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
           "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43098782",
+          "author": "Taichi Horino",
+          "description": "A recent multiomic study by Mauri et al. identified placental-like programming and human endogenous retrovirus H expression as characteristics of early-onset colorectal cancer, with potential therapeutic vulnerabilities. These findings also provide opportunities to study how early-life and long-term environmental and lifestyle exposures contribute to carcinogenesis and tumor evolution through genomic, epigenomic, and tumor microenvironment alterations.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43098782/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Placental-like reprogramming: a key early-onset colorectal cancer etiologic/pathogenic phenotype?",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43097163",
+          "author": "Ghezal Dabiry",
+          "description": "CONCLUSION: The pharmacology of this drug class appears to be context-dependent rather than construct-dependent: Clinical benefit appears to depend on disease context, treatment setting and combination strategy, although the relative contributions of these factors remain incompletely established. Rational incorporation into chemotherapy strategy will depend on pharmacogenomic patient selection, ctDNA-anchored pharmacodynamic endpoints, manufacturing timelines that outpace tumour evolution, and...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43097163/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinical Pharmacology of Personalized mRNA Neoantigen Vaccines in Oncology: Molecular Design, Cellular Disposition and Combination Chemotherapy Strategy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43092062",
+          "author": "Akbota Aitkulova",
+          "description": "Colorectal cancer (CRC) exhibits substantial genomic heterogeneity across populations, yet patients from Kazakhstan remain markedly underrepresented in large-scale genomic studies. Here, we characterized the somatic mutational landscape of CRC in a cohort from Kazakhstan using targeted next-generation sequencing (NGS) and compared the observed genomic profile with data from the American Association for Cancer Research (AACR) Project Genomics Evidence Neoplasia Information Exchange (GENIE)...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092062/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43090752",
+          "author": "Mikhail B Potievskiy",
+          "description": "Inherited cancer susceptibility and tumor microevolution concern different levels of cancer biology. This critical narrative review examines their connections in gastric, colorectal, hepatocellular, biliary tract and pancreatic cancers. We organize the evidence around four processes: mutation acquisition, early clonal establishment, microenvironmental selection and the expansion of resistant clones during treatment. For each process, we distinguish population associations from functional...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43090752/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Connecting Cancer Susceptibility with Somatic Evolution in Gastrointestinal and Hepatobiliary Cancers",
           "imageUrl": null
         },
         {
@@ -8883,6 +8913,16 @@
           "id": "pubmed:43085259",
           "author": "Van Tuong Nguyen",
           "description": "CONCLUSIONS: PHF6-mutated hematologic neoplasms are clinically heterogeneous but molecularly convergent, characterized by older age, male predominance, frequent RUNX1 alterations, secondary myeloid co-mutations, and disease evolution. The emergence of PHF6 mutation during progression in over half of patients supports its role as a transformation-associated event, while its presence in MPAL underscores its association with lineage plasticity.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43085259/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-25T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinicopathologic spectrum of PHF6 mutation across a heterogeneous cohort of myeloid malignancies: A single institution experience",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43085259",
+          "author": "Van Tuong Nguyen",
+          "description": "CONCLUSIONS: PHF6-mutated hematologic neoplasms are clinically heterogeneous but molecularly convergent, characterized by older age, male predominance, frequent RUNX1 alterations, secondary myeloid co-mutations, and disease evolution. The emergence of PHF6 mutation during progression in over half of patients supports its role as a transformation-associated event, while its presence in MPAL underscores its association with lineage plasticity.",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43085259/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261202145602&v=2.20.1.post6+d419cc9",
           "publishedOn": "2026-11-25T11:00:00.000Z",
           "wordCount": null,
@@ -8947,6 +8987,16 @@
           "publishedOn": "2026-11-25T11:00:00.000Z",
           "wordCount": null,
           "title": "Clinicopathologic spectrum of PHF6 mutation across a heterogeneous cohort of myeloid malignancies: A single institution experience",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43076971",
+          "author": "Yaren Şahin",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) is an age-associated clonal state that increases the risk of myeloid neoplasia without implying inevitable leukemic transformation. Next-generation sequencing has revealed that otherwise healthy individuals may harbor leukemia-associated somatic mutations, particularly in epigenetic regulators such as DNMT3A, TET2, and ASXL1. Although most CHIP clones remain clinically stable, a subset acquires higher-risk features through mutation-specific...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43076971/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-24T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP)",
           "imageUrl": null
         },
         {
@@ -9027,6 +9077,26 @@
           "publishedOn": "2026-11-24T11:00:00.000Z",
           "wordCount": null,
           "title": "The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP)",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43070797",
+          "author": "Jie Zhou",
+          "description": "Positive selection of somatic mutations is a driving force for cancer progression. Growing evidence shows that the emergence of a driver mutation in a tumor sample depends on individual-specific contexts, for example environmental exposures or the germline genetic background. Mutations in a driver gene could potentially bring different growth advantages in different contexts, resulting in differential selection of genes in varying contexts. Identifying which contexts modulate selection strength...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43070797/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "DiffDriver Detects Context-Associated Selection of Cancer Driver Genes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43070432",
+          "author": "Dan Tomomasa",
+          "description": "Germline RAC2 variants cause lymphocyte and/or neutrophil dysfunction, depending on the affected residue. Similar to other inborn errors of immunity, individuals carrying these variants may be predisposed to malignancy; however, the underlying mechanisms remain unclear. To investigate the mechanisms underlying lymphomagenesis in patients with germline RAC2 variants, we performed tumor genomic analyses in three patients from two kindreds carrying novel germline RAC2 variants (p.I21N and p.T58I)....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43070432/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-23T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Novel germline RAC2 variants associated with B-cell lymphoma",
           "imageUrl": null
         },
         {
@@ -9207,6 +9277,16 @@
           "publishedOn": "2026-11-23T11:00:00.000Z",
           "wordCount": null,
           "title": "Novel germline RAC2 variants associated with B-cell lymphoma",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43061194",
+          "author": "Moawiah M Naffaa",
+          "description": "Somatic mutation generation is fundamental to cancer initiation, progression, heterogeneity, and treatment resistance, yet mutagenic capacity is often interpreted primarily through constitutive defects in DNA replication and genome-maintenance pathways. Emerging evidence indicates that the probability, rate, and spectrum of newly acquired mutations can also vary with cellular physiology and environmental context. This Review examines metabolic and mitochondrial alterations, oncogenic replication...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43061194/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261203183354&v=2.20.1.post6+d419cc9",
+          "publishedOn": "2026-11-20T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Dynamic mutator states in cancer",
           "imageUrl": null
         },
         {
