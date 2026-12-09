@@ -210,8 +210,68 @@
     {
       "title": "Clonal Hematopoiesis",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl/?limit=15&utm_campaign=pubmed-2&fc=20220608003622",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&ff=20261208044110&utm_source=axios&v=2.20.2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_medium=rss&utm_campaign=pubmed-2&fc=20220608003622",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_campaign=pubmed-2&v=2.20.2&utm_medium=rss&fc=20220608003622&ff=20261209042621&utm_source=axios&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl",
       "articles": [
+        {
+          "id": "pubmed:43154147",
+          "author": "Giovanna Mantica",
+          "description": "Clonal hematopoiesis (CH) is linked to immune dysregulation and a greater risk of age-related inflammatory diseases, yet how specific somatic mutations impact hematopoietic stem cell (HSC) differentiation into immune effector cells remains understudied. Here, we demonstrate that DNMT3A-R882 CH alters neutrophil production and function. Through a single-cell-resolution functional and multi-omic investigation of HSCs from individuals with DNMT3A-R882 CH, we show that DNMT3A-R882 reshapes the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43154147/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-08T11:00:00.000Z",
+          "wordCount": null,
+          "title": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43153086",
+          "author": "Shinsuke Suzuki",
+          "description": "Composite lymphomas composed of nodal T-follicular helper cell lymphoma (nTFHL) and follicular lymphoma (FL) are rare and provide unique insights into lymphomagenesis. RHOA G17V is a well-established driver mutation in nTFHL; however, non-G17 variants remain poorly characterized. We report a case of composite lymphoma consisting of nTFHL, not otherwise specified (NOS), and FL, in which a novel RHOA p.Y34S mutation was detected by comprehensive genomic profiling. Targeted next-generation...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43153086/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-08T11:00:00.000Z",
+          "wordCount": null,
+          "title": "A novel RHOA mutation: Y34S in composite lymphoma with nodal T-follicular helper cell lymphoma and follicular lymphoma",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43149602",
+          "author": "Guangjie Zhao",
+          "description": "Ten-eleven translocation 2 (TET2) is an essential epigenetic regulator that orchestrates hematopoietic stem cell self-renewal and lineage commitment through oxidation of 5-methylcytosine and subsequent remodeling of the DNA methylation landscape. Recurrent TET2 mutations represent one of the earliest and most prevalent genetic alterations in clonal hematopoiesis in a broad spectrum of myeloid and lymphoid malignancies. TET2 has traditionally been regarded as a DNA demethylase, emerging evidence...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43149602/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "TET2 as an epigenetic signaling hub: interactome networks, metabolic control and therapeutic vulnerabilities in hematologic malignancies",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43147103",
+          "author": "Manami Matsukawa",
+          "description": "CONCLUSIONS: This analysis robustly identified CH-related hotspot variants. Our findings suggest that TI-CH variants serve as a predictive biomarker for improved ICI treatment, likely reflecting tumor-infiltrating leukocytes.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43147103/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Differentiating Clonal Hematopoiesis Hotspot Variants in Patients with Advanced Solid Tumors: Analysis of a Japanese Real-World Clinicogenomic Database",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43147084",
+          "author": "Satoyo Oda",
+          "description": "CONCLUSIONS: We established GeMSort and demonstrated its utility across independent cohorts and different testing platforms. By filtering somatic mutations, it provides a versatile, reliable method for identifying actionable PGPVs in real-world LB-CGP settings, bridging the gap between LB-CGP and established genetic testing.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43147084/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "GeMSort: Algorithm for Detecting Germline Pathogenic Variants in Liquid Genomic Profiling-Insights from C-CAT Database",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43145924",
+          "author": "Nuzhat Mahbub",
+          "description": "Lentiviral Chimeric Antigen Receptor T-cell (CAR-T) therapies create pharmacovigilance challenges that existing post-marketing surveillance systems were not designed to address. Lentiviral vector integration carries a risk of insertional mutagenesis with potential latency >10 years. This necessitates Long-Term Follow-Up (LTFU) frameworks capable of detecting rare, delayed adverse events. Regulatory agencies have established LTFU requirements of varying duration. Despite these regulations,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43145924/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Long-Term Safety Monitoring of Lentiviral CAR-T Therapies: Pharmacovigilance Gaps in Redosing, Sustainability, and Signal Detection Infrastructure",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43147103",
           "author": "Manami Matsukawa",
@@ -246,6 +306,26 @@
           "id": "pubmed:43145074",
           "author": "Ying Sun",
           "description": "Clonal hematopoiesis of indeterminate potential (CHIP) and mosaic loss of the Y chromosome (mLOY) are age-related somatic genomic mutations linked to mortality, yet their independent and combined associations with mortality remain incompletely characterized. We analyzed 205,543 UK Biobank men with CHIP and mLOY status derived from genomic data and followed them for all-cause and cause-specific mortality. During a median follow-up of 15.3 years, 28,164 deaths occurred. In multivariable Cox...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43145074/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-06T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Independent associations of clonal hematopoiesis of indeterminate potential and mosaic Y loss with all-cause and cause-specific mortality in men",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43144363",
+          "author": "Jie Zhuang",
+          "description": "Giant cell arteritis (GCA) combines recurrent inflammation with a risk of irreversible ischemic injury. Clonal hematopoiesis (CH) offers a link between aging, altered myeloid function, and these different disease trajectories. With a literature cutoff of October 8, 2026, this narrative review synthesizes clinical and mechanistic evidence and proposes a framework that integrates driver identity with clone burden, measured by variant allele fraction (VAF). Clonal hematopoiesis of indeterminate...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43144363/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-06T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal Hematopoiesis in Giant Cell Arteritis: Driver Mutations, Clone Burden, and a Proposed Framework for Relapse and Ischemic Outcomes: A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43145074",
+          "author": "Ying Sun",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) and mosaic loss of the Y chromosome (mLOY) are age-related somatic genomic mutations linked to mortality, yet their independent and combined associations with mortality remain incompletely characterized. We analyzed 205,543 UK Biobank men with CHIP and mLOY status derived from genomic data and followed them for all-cause and cause-specific mortality. During a median follow-up of 15.3 years, 28,164 deaths occurred. In multivariable Cox...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43145074/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261208044110&v=2.20.2",
           "publishedOn": "2026-12-06T11:00:00.000Z",
           "wordCount": null,
@@ -270,6 +350,56 @@
           "publishedOn": "2026-12-06T11:00:00.000Z",
           "wordCount": null,
           "title": "Clonal Hematopoiesis in Giant Cell Arteritis: Driver Mutations, Clone Burden, and a Proposed Framework for Relapse and Ischemic Outcomes: A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43139038",
+          "author": "Kristen E Schratz",
+          "description": "Critically short telomeres threaten hematopoietic stem cell extinction. We show that among individuals with inherited telomerase mutations, gain-of-function TERT promoter (p) mutations that upregulate transcription in cancer are the most common clonal hematopoiesis (CH) form but paradoxically associate with 82% fewer myeloid malignancies. Phylogenetic reconstruction revealed mutations repeatedly evolve in parallel in distinct hematopoietic stem progenitors during a single lifetime, remarkably,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43139038/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Parallel evolution of TERT promoter mutations in human hematopoietic stem cells",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43137496",
+          "author": "Xingzhi Guo",
+          "description": "CONCLUSION: Our findings indicate that CHIP is selectively associated with inflammatory, but not other, Alzheimer's disease pathological components, with mutation-specific heterogeneity.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43137496/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Abstract Supplement: Basic Science and Pathogenesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43137284",
+          "author": "Nicoleta Carmen Cosma",
+          "description": "CONCLUSION: CH mutations, particularly in DNMT3A, may confer resilience against AD-related cognitive decline and pathology. These findings support a novel link between somatic hematopoietic mutations and neurodegenerative processes, with implications for immune-modulatory therapeutic strategies.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43137284/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Abstract Supplement: Basic Science and Pathogenesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43134651",
+          "author": "Matthew Hui Liu",
+          "description": "Clonal Hematopoiesis of Indeterminate Potential (CHIP) is an age-associated expansion of hematopoietic stem cells harboring somatic mutations in the absence of overt malignancy. CHIP driver genes impart divergent effects on many biological processes, yet the mechanisms underlying these gene-specific effects, particularly in non-hematologic disease contexts, remain poorly understood. We analyzed 466 samples from the Multi-Ancestry Genomics, Epigenomics, and Transcriptomics of Alzheimer's Disease...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43134651/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Heterogeneous Effects Across Clonal Hematopoiesis of Indeterminate Potential (CHIP) Driver Mutations Challenges a Unified Model of CHIP",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43134376",
+          "author": "Inge van der Werf",
+          "description": "Stress and inflammatory cytokine-inducible APOBEC3 (A3) enzymes promote progression of many malignancies. Previously, we identified A3C overexpression in hematopoietic stem and progenitor cells (HSPCs) in the context of spaceflight-associated accelerated aging and precancer myeloproliferative neoplasm (MPN) stem cells. However, the role of A3 in age-associated clonal hematopoiesis (CH) and precancer initiation remains unclear. To investigate the functional hierarchy among A3 enzymes, we...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43134376/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "APOBEC3 Activation Drives Epitranscriptomic Remodeling and Clonal Hematopoiesis",
           "imageUrl": null
         },
         {
@@ -470,6 +600,26 @@
           "publishedOn": "2026-12-04T11:00:00.000Z",
           "wordCount": null,
           "title": "APOBEC3 Activation Drives Epitranscriptomic Remodeling and Clonal Hematopoiesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43132894",
+          "author": "Haidong Yao",
+          "description": "Lineage switching is the immunophenotypic transformation of acute leukemia from one lineage to another during disease evolution or therapy and is associated with poor prognosis. Although clonal selection may contribute, the determinants of lineage choice remain unclear. Activating KRAS mutations in hematopoietic cells induce myeloproliferative neoplasms, and, more rarely, T-cell acute lymphoblastic leukemia (T-ALL). Antioxidants have been proposed to limit oxidative damage during therapy. Here,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43132894/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-03T11:00:00.000Z",
+          "wordCount": null,
+          "title": "N-acetylcysteine and vitamin E shift KRAS-mutant myeloproliferative disease toward T-lymphoid malignancy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43132767",
+          "author": "Yuhua Ye",
+          "description": "β-thalassemia is an extensively studied monogenic disorder, yet the basis of its striking phenotypic diversity remains unresolved. Here we present the 1000 β-Thalassemia Genomes Project (KbTGP), providing the first comprehensive atlas of 1,429 Chinese genomes (1,020 probands and 409 unaffected parents, 61.63× coverage) linked to 77 clinical traits. We identify 11 independent phenotype-associated loci in probands, and 15 additional loci by integrating 2,746 ethnically matched controls from the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43132767/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-03T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The Genome Atlas of 1,020 Probands and 409 Unaffected Parents Decodes the Clinical Heterogeneity in β-thalassemia",
           "imageUrl": null
         },
         {
@@ -8211,284 +8361,24 @@
           "wordCount": null,
           "title": "Inflammation as a central driver in AML pathogenesis and therapy resistance",
           "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42857005",
-          "author": "Jingdi Liu",
-          "description": "INTRODUCTION: Neutrophils are increasingly recognized as dynamic regulators of tumor inflammation and immune remodeling. Neutrophil extracellular trap (NET)-related biomarkers have been implicated in cancer progression, but their clinical and immunological interpretation remains challenging because different circulating NET components may not represent equivalent biological processes. In multiple myeloma, a malignancy shaped by complex interactions among clonal plasma cells, hematopoiesis, and...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42857005/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Circulating Cit-H3 and MPO-DNA complexes reveal divergent neutrophil-associated immune profiles in multiple myeloma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856689",
-          "author": "Kun Zhao",
-          "description": "Frailty reflects declining physiological reserve across multiple organ systems with aging, yet the underlying biological mechanisms contributing to frailty remain poorly understood. We tested whether somatic mutations in the blood were associated with incident frailty and faster progression in 730,088 participants from UK Biobank, All of Us, BioVU and the Women's Health Initiative. We found that clonal hematopoiesis of indeterminate potential (CHIP) and autosomal mosaic chromosomal alterations...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856689/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Clonal Hematopoiesis Accelerates Frailty and Functional Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856605",
-          "author": "Aeron M Small",
-          "description": "CONCLUSIONS: Integrating human cohort data with experimental evidence using ASXL1 -mutant human macrophage-like cells and human valve cells, these findings identify ASXL1 -mutant CHIP as a distinct inflammatory subtype associated with valvular calcification and support IL-1 and IL-6 signaling as candidate therapeutic pathways for future investigation in CAVD.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856605/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ASXL1- Mutant Clonal Hematopoiesis is Associated with Calcific Aortic Valve Disease and Promotes Valvular Calcification In Vitro",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856523",
-          "author": "Isaac F López-Moyado",
-          "description": "Mutations in the Ten-Eleven Translocation (TET) family of DNA dioxygenases are among the most common epigenetic alterations in clonal hematopoiesis and hematologic malignancies, yet how TET loss of function reshapes genome evolution during cellular expansion remains to be fully understood. Here we show that loss of Tet2/3 in invariant natural killer T (iNKT) cells drives aggressive lymphoid expansion that is consistently associated with recurrent chromosome 17 trisomy, a dominant aneuploid state...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856523/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "TET loss of function selects for aneuploidies that confer a proliferative advantage",
-          "imageUrl": null
         }
       ]
     },
     {
       "title": "#cancer#tumor#evolution#somatic",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs/?limit=15&utm_campaign=pubmed-2&fc=20220608010801",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&v=2.20.2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&utm_source=axios&utm_campaign=pubmed-2&ff=20261208044110&utm_medium=rss",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_campaign=pubmed-2&utm_source=axios&v=2.20.2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&ff=20261209042621&utm_medium=rss&fc=20220608010801",
       "articles": [
+        {
+          "id": "pubmed:43147717",
+          "author": "Amma Asare",
+          "description": "CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43147717/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43147717",
           "author": "Amma Asare",
@@ -8497,6 +8387,26 @@
           "publishedOn": "2026-12-07T11:00:00.000Z",
           "wordCount": null,
           "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135724",
+          "author": "Hoa Tran",
+          "description": "The contribution of somatic copy number alterations (CNAs) to breast cancer metastasis remains poorly defined. Using xenografts from nine neoadjuvant-naive triple-negative breast cancers, we studied the fitness of copy number clones from orthotopic tumors to spontaneous metastases. We found strong patient-dependent metastatic site preference, where single-cell whole-genome sequencing revealed that distant metastases most often arose from the minor-prevalence clones in the primary tumors....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135724/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Somatic copy number mutations contribute to fitness in transplantation models of spontaneous human breast cancer metastasis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135457",
+          "author": "Jack M Craig",
+          "description": "INTRODUCTION: Single-cell RNA sequencing (scRNA-seq) simultaneously provides gene-expression profiles and genetic variants from individual cells, creating an opportunity to relate cellular phenotypes to their somatic evolutionary histories. However, delineating genetic types (GTs) from scRNA-seq remains difficult because most bases remain undetected in each cellular genome and are accompanied by false-positive and false-negative base calls.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135457/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
           "imageUrl": null
         },
         {
@@ -8577,6 +8487,26 @@
           "publishedOn": "2026-12-04T11:00:00.000Z",
           "wordCount": null,
           "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43120055",
+          "author": "Rebecca L Eccles",
+          "description": "Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Challenges posed by extrachromosomal DNA in cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115461",
+          "author": "Rabeya Sultana Badhon",
+          "description": "CONCLUSIONS: Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115461/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
           "imageUrl": null
         },
         {
@@ -8727,6 +8657,36 @@
           "publishedOn": "2026-12-01T11:00:00.000Z",
           "wordCount": null,
           "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113998",
+          "author": "Naipeng Hou",
+          "description": "Precision oncology increasingly requires large-animal models that enable spatially and temporally controlled tumor initiation, accommodate complex and evolving mutational landscapes, and remain economically scalable. Here, we develop Editable-Oncopig (EOpig), a heritable, ready-to-use tumor pig platform that integrates conditional oncogenic activation with iterative in vivo somatic genome editing. We engineered a Cre-inducible, all-in-one knock-in cassette encoding...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113998/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113422",
+          "author": "Chien-Hung Shih",
+          "description": "CONCLUSION: These findings suggest that serial ctDNA profiling can capture the molecular evolution of mCRPC under therapeutic pressure, providing a framework for early identification of resistance mechanisms and composite biomarker-based risk stratification. Prospective validation in larger, independent cohorts is required before clinical implementation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113422/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Longitudinal Somatic Mutational Dynamics in ctDNA From Patients With Metastatic Castration-Resistant Prostate Cancer Receiving Androgen Receptor-Directed Therapy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43111270",
+          "author": "Wei Zhao",
+          "description": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43111270/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx",
           "imageUrl": null
         },
         {
@@ -8973,6 +8933,16 @@
           "id": "pubmed:43100547",
           "author": "Srinivas Rajagopalan",
           "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-27T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43100547",
+          "author": "Srinivas Rajagopalan",
+          "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261208044110&v=2.20.2",
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
@@ -9077,6 +9047,46 @@
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
           "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43098782",
+          "author": "Taichi Horino",
+          "description": "A recent multiomic study by Mauri et al. identified placental-like programming and human endogenous retrovirus H expression as characteristics of early-onset colorectal cancer, with potential therapeutic vulnerabilities. These findings also provide opportunities to study how early-life and long-term environmental and lifestyle exposures contribute to carcinogenesis and tumor evolution through genomic, epigenomic, and tumor microenvironment alterations.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43098782/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Placental-like reprogramming: a key early-onset colorectal cancer etiologic/pathogenic phenotype?",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43097163",
+          "author": "Ghezal Dabiry",
+          "description": "CONCLUSION: The pharmacology of this drug class appears to be context-dependent rather than construct-dependent: Clinical benefit appears to depend on disease context, treatment setting and combination strategy, although the relative contributions of these factors remain incompletely established. Rational incorporation into chemotherapy strategy will depend on pharmacogenomic patient selection, ctDNA-anchored pharmacodynamic endpoints, manufacturing timelines that outpace tumour evolution, and...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43097163/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinical Pharmacology of Personalized mRNA Neoantigen Vaccines in Oncology: Molecular Design, Cellular Disposition and Combination Chemotherapy Strategy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43092062",
+          "author": "Akbota Aitkulova",
+          "description": "Colorectal cancer (CRC) exhibits substantial genomic heterogeneity across populations, yet patients from Kazakhstan remain markedly underrepresented in large-scale genomic studies. Here, we characterized the somatic mutational landscape of CRC in a cohort from Kazakhstan using targeted next-generation sequencing (NGS) and compared the observed genomic profile with data from the American Association for Cancer Research (AACR) Project Genomics Evidence Neoplasia Information Exchange (GENIE)...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092062/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43090752",
+          "author": "Mikhail B Potievskiy",
+          "description": "Inherited cancer susceptibility and tumor microevolution concern different levels of cancer biology. This critical narrative review examines their connections in gastric, colorectal, hepatocellular, biliary tract and pancreatic cancers. We organize the evidence around four processes: mutation acquisition, early clonal establishment, microenvironmental selection and the expansion of resistant clones during treatment. For each process, we distinguish population associations from functional...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43090752/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Connecting Cancer Susceptibility with Somatic Evolution in Gastrointestinal and Hepatobiliary Cancers",
           "imageUrl": null
         },
         {
@@ -9563,6 +9573,16 @@
           "id": "pubmed:43085259",
           "author": "Van Tuong Nguyen",
           "description": "CONCLUSIONS: PHF6-mutated hematologic neoplasms are clinically heterogeneous but molecularly convergent, characterized by older age, male predominance, frequent RUNX1 alterations, secondary myeloid co-mutations, and disease evolution. The emergence of PHF6 mutation during progression in over half of patients supports its role as a transformation-associated event, while its presence in MPAL underscores its association with lineage plasticity.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43085259/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-25T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinicopathologic spectrum of PHF6 mutation across a heterogeneous cohort of myeloid malignancies: A single institution experience",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43085259",
+          "author": "Van Tuong Nguyen",
+          "description": "CONCLUSIONS: PHF6-mutated hematologic neoplasms are clinically heterogeneous but molecularly convergent, characterized by older age, male predominance, frequent RUNX1 alterations, secondary myeloid co-mutations, and disease evolution. The emergence of PHF6 mutation during progression in over half of patients supports its role as a transformation-associated event, while its presence in MPAL underscores its association with lineage plasticity.",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43085259/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261208044110&v=2.20.2",
           "publishedOn": "2026-11-25T11:00:00.000Z",
           "wordCount": null,
@@ -9687,6 +9707,16 @@
           "publishedOn": "2026-11-25T11:00:00.000Z",
           "wordCount": null,
           "title": "Clinicopathologic spectrum of PHF6 mutation across a heterogeneous cohort of myeloid malignancies: A single institution experience",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43076971",
+          "author": "Yaren Şahin",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP) is an age-associated clonal state that increases the risk of myeloid neoplasia without implying inevitable leukemic transformation. Next-generation sequencing has revealed that otherwise healthy individuals may harbor leukemia-associated somatic mutations, particularly in epigenetic regulators such as DNMT3A, TET2, and ASXL1. Although most CHIP clones remain clinically stable, a subset acquires higher-risk features through mutation-specific...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43076971/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261209042621&v=2.20.2",
+          "publishedOn": "2026-11-24T11:00:00.000Z",
+          "wordCount": null,
+          "title": "The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP)",
           "imageUrl": null
         },
         {
@@ -14767,326 +14797,6 @@
           "publishedOn": "2026-10-14T10:00:00.000Z",
           "wordCount": null,
           "title": "Concordance of tumor-informed and tumor-agnostic ctDNA assays for treatment response monitoring in advanced solid tumors",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261112003707&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261110233144&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261110004921&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261108232810&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261107231310&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261106232845&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261105235613&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261104235635&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261103234151&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261103001055&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261101231122&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261101000741&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261030235431&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261030001159&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 1325,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pubmed/persistent/pubmed-meta-image-v2.jpg"
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261029001159&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261027234933&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": 532,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261015225848&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261014230110&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261013232252&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261013011806&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42856273",
-          "author": "Eftychia Chatziioannou",
-          "description": "Genomic events and their timing that grant a primary tumour the competence to disseminate remain poorly defined. We performed sequencing of 247 stage I/II primary cutaneous melanomas (CMs) and 60 matched metastases without intervening therapy from a prospectively followed registry cohort with a median followup of 92 months, integrating copy-number, mutational, protein and spatial-transcriptomic analyses. Relapse was not distinguished by oncogenic point mutations, which were largely shared...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42856273/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261012000846&v=2.20.1",
-          "publishedOn": "2026-10-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Genomic correlates of metastatic competence and progression in human melanoma",
           "imageUrl": null
         }
       ]
