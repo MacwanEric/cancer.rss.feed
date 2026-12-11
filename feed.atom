@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://macwaneric.github.io/cancer.rss.feed/index.html</id>
     <title>CancerFeed</title>
-    <updated>2026-12-10T12:48:34.055Z</updated>
+    <updated>2026-12-11T13:30:56.215Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://macwaneric.github.io/cancer.rss.feed/index.html"/>
     <link rel="self" href="https://macwaneric.github.io/cancer.rss.feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Germline and somatic variation influence nuclear-mitochondrial crosstalk in tumourigenesis]]></title>
+        <id>pubmed:43167835</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43167835/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-11T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: Our findings uncover distinct germline and somatic variation patterns that shape mitochondrial genome dynamics during tumour evolution. These results underscore the importance of nuclear-mitochondrial crosstalk in cancer and may help guide mitochondrial-targeted therapeutic strategies.]]></summary>
+        <author>
+            <name>Maëlle Daunesse</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extracellular traps as downstream effectors and amplifiers of cardiovascular disease in clonal hematopoiesis of indeterminate potential]]></title>
+        <id>pubmed:43166592</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43166592/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-10T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Clonal hematopoiesis of indeterminate potential (CHIP) arises from clonally expanded hematopoietic stem cells carrying somatic mutations in DNMT3A (DNA methyltransferase 3A), TET2 (ten-eleven translocation 2), ASXL1 (additional sex combs-like 1) and JAK2 (Janus kinase 2). Independent of conventional risk factors, CHIP is associated with a 1.9-fold increased risk of coronary heart disease in prospective analyses and a 4.0-fold increased risk of early-onset myocardial infarction in retrospective...]]></summary>
+        <author>
+            <name>Ximian Zheng</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Truncating PPM1D variants in recurrent endometrial cancer: Correlative findings from a phase 2 trial of avelumab and talazoparib]]></title>
+        <id>pubmed:43166295</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43166295/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-10T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: Truncating PPM1D variants were frequent in serial tumor-only serum cfDNA although their cellular origin could not be definitely established without matched leukocyte sequencing. These findings highlight the importance of incorporating matched leukocyte sequencing and protocol-defined plasma collection into future correlative studies.]]></summary>
+        <author>
+            <name>Niek Van Wietmarschen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Real-world cardiovascular disease outcomes in adults with acquired immune aplastic anaemia]]></title>
+        <id>pubmed:43162115</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43162115/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-10T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Cardiovascular disease (CVD) burden in patients with acquired immune aplastic anaemia (AA) remains poorly characterized despite unique susceptibilities related to anaemia, blood transfusions, treatment toxicities and clonal haematopoiesis. In this retrospective cohort study, we assessed new cardiovascular events in 113 consecutive adults with AA at our tertiary centre from 2003 to 2025. Patients were classified as no CVD (n = 67), pre-existing CVD (n = 16) and new CVD after AA (n = 30). The...]]></summary>
+        <author>
+            <name>Jimmy Lee</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Real-world cardiovascular disease outcomes in adults with acquired immune aplastic anaemia]]></title>
         <id>pubmed:43162115</id>
@@ -19,11 +59,41 @@
     <entry>
         <title type="html"><![CDATA[TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types]]></title>
         <id>pubmed:43159714</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43159714/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-09T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Somatic evolution in cancer is driven by mutations that alter cellular proliferation and survival. Site-specific cancer effect, defined as the scaled selection for a somatic variant from organogenesis to tumor resection, can be estimated from tumor DNA sequence data by comparing observed substitution rates to neutral mutation rates inferred from tissue-specific covariates and trinucleotide mutational signatures. However, use of effect estimates typically requires execution of a replete...]]></summary>
+        <author>
+            <name>Prarthana Sanjeeva Reddy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types]]></title>
+        <id>pubmed:43159714</id>
         <link href="https://pubmed.ncbi.nlm.nih.gov/43159714/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261210074832&amp;v=2.20.2"/>
         <updated>2026-12-09T11:00:00.000Z</updated>
         <summary type="html"><![CDATA[Somatic evolution in cancer is driven by mutations that alter cellular proliferation and survival. Site-specific cancer effect, defined as the scaled selection for a somatic variant from organogenesis to tumor resection, can be estimated from tumor DNA sequence data by comparing observed substitution rates to neutral mutation rates inferred from tissue-specific covariates and trinucleotide mutational signatures. However, use of effect estimates typically requires execution of a replete...]]></summary>
         <author>
             <name>Prarthana Sanjeeva Reddy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells]]></title>
+        <id>pubmed:43154147</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43154147/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-08T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Clonal hematopoiesis (CH) is linked to immune dysregulation and a greater risk of age-related inflammatory diseases, yet how specific somatic mutations impact hematopoietic stem cell (HSC) differentiation into immune effector cells remains understudied. Here, we demonstrate that DNMT3A-R882 CH alters neutrophil production and function. Through a single-cell-resolution functional and multi-omic investigation of HSCs from individuals with DNMT3A-R882 CH, we show that DNMT3A-R882 reshapes the...]]></summary>
+        <author>
+            <name>Giovanna Mantica</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A novel RHOA mutation: Y34S in composite lymphoma with nodal T-follicular helper cell lymphoma and follicular lymphoma]]></title>
+        <id>pubmed:43153086</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43153086/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-08T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Composite lymphomas composed of nodal T-follicular helper cell lymphoma (nTFHL) and follicular lymphoma (FL) are rare and provide unique insights into lymphomagenesis. RHOA G17V is a well-established driver mutation in nTFHL; however, non-G17 variants remain poorly characterized. We report a case of composite lymphoma consisting of nTFHL, not otherwise specified (NOS), and FL, in which a novel RHOA p.Y34S mutation was detected by comprehensive genomic profiling. Targeted next-generation...]]></summary>
+        <author>
+            <name>Shinsuke Suzuki</name>
         </author>
     </entry>
     <entry>
@@ -64,6 +134,46 @@
         <summary type="html"><![CDATA[Composite lymphomas composed of nodal T-follicular helper cell lymphoma (nTFHL) and follicular lymphoma (FL) are rare and provide unique insights into lymphomagenesis. RHOA G17V is a well-established driver mutation in nTFHL; however, non-G17 variants remain poorly characterized. We report a case of composite lymphoma consisting of nTFHL, not otherwise specified (NOS), and FL, in which a novel RHOA p.Y34S mutation was detected by comprehensive genomic profiling. Targeted next-generation...]]></summary>
         <author>
             <name>Shinsuke Suzuki</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TET2 as an epigenetic signaling hub: interactome networks, metabolic control and therapeutic vulnerabilities in hematologic malignancies]]></title>
+        <id>pubmed:43149602</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43149602/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-07T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ten-eleven translocation 2 (TET2) is an essential epigenetic regulator that orchestrates hematopoietic stem cell self-renewal and lineage commitment through oxidation of 5-methylcytosine and subsequent remodeling of the DNA methylation landscape. Recurrent TET2 mutations represent one of the earliest and most prevalent genetic alterations in clonal hematopoiesis in a broad spectrum of myeloid and lymphoid malignancies. TET2 has traditionally been regarded as a DNA demethylase, emerging evidence...]]></summary>
+        <author>
+            <name>Guangjie Zhao</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Differentiating Clonal Hematopoiesis Hotspot Variants in Patients with Advanced Solid Tumors: Analysis of a Japanese Real-World Clinicogenomic Database]]></title>
+        <id>pubmed:43147103</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43147103/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-07T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: This analysis robustly identified CH-related hotspot variants. Our findings suggest that TI-CH variants serve as a predictive biomarker for improved ICI treatment, likely reflecting tumor-infiltrating leukocytes.]]></summary>
+        <author>
+            <name>Manami Matsukawa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GeMSort: Algorithm for Detecting Germline Pathogenic Variants in Liquid Genomic Profiling-Insights from C-CAT Database]]></title>
+        <id>pubmed:43147084</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43147084/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-07T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: We established GeMSort and demonstrated its utility across independent cohorts and different testing platforms. By filtering somatic mutations, it provides a versatile, reliable method for identifying actionable PGPVs in real-world LB-CGP settings, bridging the gap between LB-CGP and established genetic testing.]]></summary>
+        <author>
+            <name>Satoyo Oda</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Long-Term Safety Monitoring of Lentiviral CAR-T Therapies: Pharmacovigilance Gaps in Redosing, Sustainability, and Signal Detection Infrastructure]]></title>
+        <id>pubmed:43145924</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43145924/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-07T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Lentiviral Chimeric Antigen Receptor T-cell (CAR-T) therapies create pharmacovigilance challenges that existing post-marketing surveillance systems were not designed to address. Lentiviral vector integration carries a risk of insertional mutagenesis with potential latency >10 years. This necessitates Long-Term Follow-Up (LTFU) frameworks capable of detecting rare, delayed adverse events. Regulatory agencies have established LTFU requirements of varying duration. Despite these regulations,...]]></summary>
+        <author>
+            <name>Nuzhat Mahbub</name>
         </author>
     </entry>
     <entry>
@@ -179,6 +289,16 @@
     <entry>
         <title type="html"><![CDATA[Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment]]></title>
         <id>pubmed:43147717</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43147717/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-07T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.]]></summary>
+        <author>
+            <name>Amma Asare</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment]]></title>
+        <id>pubmed:43147717</id>
         <link href="https://pubmed.ncbi.nlm.nih.gov/43147717/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261210074832&amp;v=2.20.2"/>
         <updated>2026-12-07T11:00:00.000Z</updated>
         <summary type="html"><![CDATA[CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.]]></summary>
@@ -204,6 +324,26 @@
         <summary type="html"><![CDATA[CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.]]></summary>
         <author>
             <name>Amma Asare</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Independent associations of clonal hematopoiesis of indeterminate potential and mosaic Y loss with all-cause and cause-specific mortality in men]]></title>
+        <id>pubmed:43145074</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43145074/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-06T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Clonal hematopoiesis of indeterminate potential (CHIP) and mosaic loss of the Y chromosome (mLOY) are age-related somatic genomic mutations linked to mortality, yet their independent and combined associations with mortality remain incompletely characterized. We analyzed 205,543 UK Biobank men with CHIP and mLOY status derived from genomic data and followed them for all-cause and cause-specific mortality. During a median follow-up of 15.3 years, 28,164 deaths occurred. In multivariable Cox...]]></summary>
+        <author>
+            <name>Ying Sun</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clonal Hematopoiesis in Giant Cell Arteritis: Driver Mutations, Clone Burden, and a Proposed Framework for Relapse and Ischemic Outcomes: A Narrative Review]]></title>
+        <id>pubmed:43144363</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43144363/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-06T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Giant cell arteritis (GCA) combines recurrent inflammation with a risk of irreversible ischemic injury. Clonal hematopoiesis (CH) offers a link between aging, altered myeloid function, and these different disease trajectories. With a literature cutoff of October 8, 2026, this narrative review synthesizes clinical and mechanistic evidence and proposes a framework that integrates driver identity with clone burden, measured by variant allele fraction (VAF). Clonal hematopoiesis of indeterminate...]]></summary>
+        <author>
+            <name>Jie Zhuang</name>
         </author>
     </entry>
     <entry>
@@ -274,6 +414,46 @@
         <summary type="html"><![CDATA[Giant cell arteritis (GCA) combines recurrent inflammation with a risk of irreversible ischemic injury. Clonal hematopoiesis (CH) offers a link between aging, altered myeloid function, and these different disease trajectories. With a literature cutoff of October 8, 2026, this narrative review synthesizes clinical and mechanistic evidence and proposes a framework that integrates driver identity with clone burden, measured by variant allele fraction (VAF). Clonal hematopoiesis of indeterminate...]]></summary>
         <author>
             <name>Jie Zhuang</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Parallel evolution of TERT promoter mutations in human hematopoietic stem cells]]></title>
+        <id>pubmed:43139038</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43139038/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Critically short telomeres threaten hematopoietic stem cell extinction. We show that among individuals with inherited telomerase mutations, gain-of-function TERT promoter (p) mutations that upregulate transcription in cancer are the most common clonal hematopoiesis (CH) form but paradoxically associate with 82% fewer myeloid malignancies. Phylogenetic reconstruction revealed mutations repeatedly evolve in parallel in distinct hematopoietic stem progenitors during a single lifetime, remarkably,...]]></summary>
+        <author>
+            <name>Kristen E Schratz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abstract Supplement: Basic Science and Pathogenesis]]></title>
+        <id>pubmed:43137496</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43137496/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSION: Our findings indicate that CHIP is selectively associated with inflammatory, but not other, Alzheimer's disease pathological components, with mutation-specific heterogeneity.]]></summary>
+        <author>
+            <name>Xingzhi Guo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abstract Supplement: Basic Science and Pathogenesis]]></title>
+        <id>pubmed:43137284</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43137284/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSION: CH mutations, particularly in DNMT3A, may confer resilience against AD-related cognitive decline and pathology. These findings support a novel link between somatic hematopoietic mutations and neurodegenerative processes, with implications for immune-modulatory therapeutic strategies.]]></summary>
+        <author>
+            <name>Nicoleta Carmen Cosma</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Heterogeneous Effects Across Clonal Hematopoiesis of Indeterminate Potential (CHIP) Driver Mutations Challenges a Unified Model of CHIP]]></title>
+        <id>pubmed:43134651</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43134651/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&amp;fc=20220608003622&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Clonal Hematopoiesis of Indeterminate Potential (CHIP) is an age-associated expansion of hematopoietic stem cells harboring somatic mutations in the absence of overt malignancy. CHIP driver genes impart divergent effects on many biological processes, yet the mechanisms underlying these gene-specific effects, particularly in non-hematologic disease contexts, remain poorly understood. We analyzed 466 samples from the Multi-Ancestry Genomics, Epigenomics, and Transcriptomics of Alzheimer's Disease...]]></summary>
+        <author>
+            <name>Matthew Hui Liu</name>
         </author>
     </entry>
     <entry>
@@ -574,6 +754,26 @@
         <summary type="html"><![CDATA[Stress and inflammatory cytokine-inducible APOBEC3 (A3) enzymes promote progression of many malignancies. Previously, we identified A3C overexpression in hematopoietic stem and progenitor cells (HSPCs) in the context of spaceflight-associated accelerated aging and precancer myeloproliferative neoplasm (MPN) stem cells. However, the role of A3 in age-associated clonal hematopoiesis (CH) and precancer initiation remains unclear. To investigate the functional hierarchy among A3 enzymes, we...]]></summary>
         <author>
             <name>Inge van der Werf</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Somatic copy number mutations contribute to fitness in transplantation models of spontaneous human breast cancer metastasis]]></title>
+        <id>pubmed:43135724</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43135724/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The contribution of somatic copy number alterations (CNAs) to breast cancer metastasis remains poorly defined. Using xenografts from nine neoadjuvant-naive triple-negative breast cancers, we studied the fitness of copy number clones from orthotopic tumors to spontaneous metastases. We found strong patient-dependent metastatic site preference, where single-cell whole-genome sequencing revealed that distant metastases most often arose from the minor-prevalence clones in the primary tumors....]]></summary>
+        <author>
+            <name>Hoa Tran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing]]></title>
+        <id>pubmed:43135457</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43135457/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[INTRODUCTION: Single-cell RNA sequencing (scRNA-seq) simultaneously provides gene-expression profiles and genetic variants from individual cells, creating an opportunity to relate cellular phenotypes to their somatic evolutionary histories. However, delineating genetic types (GTs) from scRNA-seq remains difficult because most bases remain undetected in each cellular genome and are accompanied by false-positive and false-negative base calls.]]></summary>
+        <author>
+            <name>Jack M Craig</name>
         </author>
     </entry>
     <entry>
@@ -1299,6 +1499,26 @@
     <entry>
         <title type="html"><![CDATA[Challenges posed by extrachromosomal DNA in cancer]]></title>
         <id>pubmed:43120055</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-01T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...]]></summary>
+        <author>
+            <name>Rebecca L Eccles</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review]]></title>
+        <id>pubmed:43115461</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43115461/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-12-01T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSIONS: Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.]]></summary>
+        <author>
+            <name>Rabeya Sultana Badhon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Challenges posed by extrachromosomal DNA in cancer]]></title>
+        <id>pubmed:43120055</id>
         <link href="https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261210074832&amp;v=2.20.2"/>
         <updated>2026-12-01T11:00:00.000Z</updated>
         <summary type="html"><![CDATA[Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...]]></summary>
@@ -1744,6 +1964,36 @@
         <summary type="html"><![CDATA[BACKGROUND: The gastro-intestinal microbiota is a key regulator of systemic immunity and inflammatory tone and it contributes to normal haematopoiesis through microbial metabolites, barrier integrity, and host-microbe immune signalling. Disruption of this has been increasingly linked to the development, clinical course, and treatment-related complications of haematological disorders, including clonal haematopoiesis of indeterminate potential (CHIP), leukaemias, and plasma cell neoplasms (PCNs).]]></summary>
         <author>
             <name>José Manuel Moreno-Mirón</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing]]></title>
+        <id>pubmed:43113998</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43113998/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-30T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Precision oncology increasingly requires large-animal models that enable spatially and temporally controlled tumor initiation, accommodate complex and evolving mutational landscapes, and remain economically scalable. Here, we develop Editable-Oncopig (EOpig), a heritable, ready-to-use tumor pig platform that integrates conditional oncogenic activation with iterative in vivo somatic genome editing. We engineered a Cre-inducible, all-in-one knock-in cassette encoding...]]></summary>
+        <author>
+            <name>Naipeng Hou</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Longitudinal Somatic Mutational Dynamics in ctDNA From Patients With Metastatic Castration-Resistant Prostate Cancer Receiving Androgen Receptor-Directed Therapy]]></title>
+        <id>pubmed:43113422</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43113422/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-30T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSION: These findings suggest that serial ctDNA profiling can capture the molecular evolution of mCRPC under therapeutic pressure, providing a framework for early identification of resistance mechanisms and composite biomarker-based risk stratification. Prospective validation in larger, independent cohorts is required before clinical implementation.]]></summary>
+        <author>
+            <name>Chien-Hung Shih</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx]]></title>
+        <id>pubmed:43111270</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43111270/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-30T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles....]]></summary>
+        <author>
+            <name>Wei Zhao</name>
         </author>
     </entry>
     <entry>
@@ -2329,6 +2579,16 @@
     <entry>
         <title type="html"><![CDATA[Non-invasive detection of tissue clonal mosaicism in chronic disease]]></title>
         <id>pubmed:43100547</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-27T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...]]></summary>
+        <author>
+            <name>Srinivas Rajagopalan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Non-invasive detection of tissue clonal mosaicism in chronic disease]]></title>
+        <id>pubmed:43100547</id>
         <link href="https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261210074832&amp;v=2.20.2"/>
         <updated>2026-11-27T11:00:00.000Z</updated>
         <summary type="html"><![CDATA[Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...]]></summary>
@@ -2574,6 +2834,46 @@
         <summary type="html"><![CDATA[Lentiviral vectors enable durable gene correction in hematopoietic stem cells but carry a risk of insertional mutagenesis, potentially leading to clonal expansion and hematologic malignancies. This review examines the mechanisms underlying this risk, recent clinical safety signals, and strategies to improve the safety of gene therapy. Here, we review evidence from clinical trials, mechanistic studies, and preclinical research, focusing on vector integration, promoter activity, clonal...]]></summary>
         <author>
             <name>Frank J T Staal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Placental-like reprogramming: a key early-onset colorectal cancer etiologic/pathogenic phenotype?]]></title>
+        <id>pubmed:43098782</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43098782/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-26T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A recent multiomic study by Mauri et al. identified placental-like programming and human endogenous retrovirus H expression as characteristics of early-onset colorectal cancer, with potential therapeutic vulnerabilities. These findings also provide opportunities to study how early-life and long-term environmental and lifestyle exposures contribute to carcinogenesis and tumor evolution through genomic, epigenomic, and tumor microenvironment alterations.]]></summary>
+        <author>
+            <name>Taichi Horino</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clinical Pharmacology of Personalized mRNA Neoantigen Vaccines in Oncology: Molecular Design, Cellular Disposition and Combination Chemotherapy Strategy]]></title>
+        <id>pubmed:43097163</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43097163/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-26T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CONCLUSION: The pharmacology of this drug class appears to be context-dependent rather than construct-dependent: Clinical benefit appears to depend on disease context, treatment setting and combination strategy, although the relative contributions of these factors remain incompletely established. Rational incorporation into chemotherapy strategy will depend on pharmacogenomic patient selection, ctDNA-anchored pharmacodynamic endpoints, manufacturing timelines that outpace tumour evolution, and...]]></summary>
+        <author>
+            <name>Ghezal Dabiry</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan]]></title>
+        <id>pubmed:43092062</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43092062/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-26T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Colorectal cancer (CRC) exhibits substantial genomic heterogeneity across populations, yet patients from Kazakhstan remain markedly underrepresented in large-scale genomic studies. Here, we characterized the somatic mutational landscape of CRC in a cohort from Kazakhstan using targeted next-generation sequencing (NGS) and compared the observed genomic profile with data from the American Association for Cancer Research (AACR) Project Genomics Evidence Neoplasia Information Exchange (GENIE)...]]></summary>
+        <author>
+            <name>Akbota Aitkulova</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Connecting Cancer Susceptibility with Somatic Evolution in Gastrointestinal and Hepatobiliary Cancers]]></title>
+        <id>pubmed:43090752</id>
+        <link href="https://pubmed.ncbi.nlm.nih.gov/43090752/?utm_source=axios&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&amp;fc=20220608010801&amp;ff=20261211083054&amp;v=2.20.2"/>
+        <updated>2026-11-26T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Inherited cancer susceptibility and tumor microevolution concern different levels of cancer biology. This critical narrative review examines their connections in gastric, colorectal, hepatocellular, biliary tract and pancreatic cancers. We organize the evidence around four processes: mutation acquisition, early clonal establishment, microenvironmental selection and the expansion of resistant clones during treatment. For each process, we distinguish population associations from functional...]]></summary>
+        <author>
+            <name>Mikhail B Potievskiy</name>
         </author>
     </entry>
     <entry>
