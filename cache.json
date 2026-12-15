@@ -210,8 +210,88 @@
     {
       "title": "Clonal Hematopoiesis",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl/?limit=15&utm_campaign=pubmed-2&fc=20220608003622",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261214071600&v=2.20.2&utm_medium=rss&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_source=axios&utm_campaign=pubmed-2",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&ff=20261215130748&utm_source=axios&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&v=2.20.2&utm_medium=rss&utm_campaign=pubmed-2",
       "articles": [
+        {
+          "id": "pubmed:43187864",
+          "author": "A D Kuchevskaia",
+          "description": "The transcription factor Kaiso, encoded by ZBTB33, is considered a potential regulator of clonal hematopoiesis; however, its role in shaping the B-cell receptor (BCR) repertoire remains uncharacterized. In this study, we performed a comparative analysis of immunoglobulin heavy-chain (IGH) repertoires in splenic B220^(+) cells from wild-type and Kaiso-knockout mice at 1, 3, and 6 months of age. Knockout mice at 1 and 3 months of age exhibited an increase in the number of clonotypes and the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43187864/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Effects of Kaiso Knockout on the B-Cell Receptor Repertoire in Mice",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43186556",
+          "author": "Gaku Tanaka",
+          "description": "Mutations associated with clonal hematopoiesis of indeterminate potential (CHIP) are linked to myelodysplastic syndromes (MDS), with TET2 being the most frequently mutated gene. Although previous studies suggest that the NLRP3 inflammasome contributes to erythroid differentiation defects in TET2-deficient cells, direct pharmacological evidence has been lacking. Here, we investigated whether NLRP3 inhibition could ameliorate erythropoietic abnormalities caused by TET2 deficiency. We generated...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43186556/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "NLRP3 inflammasome as a therapeutic target for impaired erythropoiesis associated with TET2 deficiency",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43185216",
+          "author": "Chandan Sanghera",
+          "description": "Relapse after chemotherapy and ASCT for PTCL remains high at 50%, highlighting the need for biomarkers to guide candidate selection and peri-transplant surveillance. Existing MRD assays for PTCL lack the sensitivity and specificity needed for clinical utility, and ctDNA-based monitoring, though sensitive, is confounded by mutations shared with clonal hematopoiesis (CH). To overcome these limitations, we developed an individualized, lineage-informed MRD strategy. We performed WES on diagnostic or...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43185216/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cell lineage informed MRD predicts relapse after autologous transplantation in PTCL: Results from PETAL consortium",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43183226",
+          "author": "Yedan Wu",
+          "description": "RATIONALE: Erythrocytosis during anticancer treatment requires evaluation for relative, secondary, and primary causes. Incidental clonal hematopoiesis can complicate interpretation of hematologic and molecular findings.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43183226/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Unexplained erythrocytosis during chemo-immunotherapy in a patient with lung squamous cell carcinoma and incidental low-VAF PPM1D-mutant clonal hematopoiesis: A case report",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43182878",
+          "author": "Andrea Cossarizza",
+          "description": "The aging immune system is caught in a paradox. It is chronically activated yet progressively less able to mount a coordinated response, a combination captured by the paired concepts of inflammaging and immunosenescence. In this review we argue that this same combination is not confined to old age but forms the mechanistic core of two of the most consequential acute syndromes in clinical medicine, namely bacterial sepsis and severe COVID-19. We propose that inflammaging is best understood not as...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43182878/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Through the Lens of Inflammaging: How the Aging Immune System Shapes Sepsis and Severe COVID-19",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43178871",
+          "author": "Qierra R Brockman",
+          "description": "Clonal hematopoiesis (CH) is an age-associated condition driven by the expansion of hematopoietic stem cells (HSCs) harboring somatic driver mutations, most commonly DNMT3A and TET2. Traditionally, CH is associated with myeloid skewing, chronic inflammation, and increased leukemic risk. CH is now recognized as a systemic modifier of immune states and function with broad implications for inflammatory diseases and cancer. In solid tumors, emerging evidence suggests that CH may exert...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43178871/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Mutation-specific immune programs in clonal hematopoiesis: implications for solid tumor biology and immunotherapeutic approaches",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43174494",
+          "author": "Katia Scala",
+          "description": "Oncogenomics has extended cancer diagnostics beyond morphology-based assessment toward integrated molecular characterization. Next-generation sequencing (NGS) of formalin-fixed paraffin-embedded (FFPE) tissues and liquid-biopsy (LB) specimens enables molecular profiling, while serial circulating tumor DNA (ctDNA) analysis can support disease monitoring and, in selected settings, treatment decisions. However, translating molecular findings into clinically meaningful information involves...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43174494/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Technical, Ethical, Interpretive, and Legal Challenges in Oncogenomic Reporting: From Specimen Collection to Clinical Reporting-The Illusion of Certainty",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43173972",
+          "author": "Anna Beata Herba",
+          "description": "CONCLUSIONS: CH in FA appears to occur more frequently and at a younger age than in the general population. CH was associated with disease progression and advanced hematologic disease in FA, whereas the prognostic relevance of individual mutations and clonal complexity requires validation in larger prospective cohorts.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43173972/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal Hematopoiesis and Clonal Evolution in Patients with Fanconi Anemia",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43178871",
           "author": "Qierra R Brockman",
@@ -290,6 +370,76 @@
           "publishedOn": "2026-12-12T11:00:00.000Z",
           "wordCount": null,
           "title": "Clonal Hematopoiesis and Clonal Evolution in Patients with Fanconi Anemia",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171714",
+          "author": "Berkan Kurt",
+          "description": "CONCLUSIONS: In this large population-based study, IL-6 predicts MACE and CV death independently of established risk markers. These findings affirm the prognostic relevance of IL-6-associated inflammation in individuals without known ASCVD.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171714/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Interleukin-6 and cardiovascular prognosis in individuals without manifest atherosclerosis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171248",
+          "author": "Suman Kambhampati",
+          "description": "In US veterans, military environmental exposures to burn pit emissions, industrial chemicals, fuel combustion products, and other toxins may increase the incidence of clonal myeloid disorders, such as clonal hematopoiesis (CH), clonal cytopenia of undetermined significance (CCUS), myelodysplastic syndrome (MDS), and acute myeloid leukemia. The Veterans Health Administration diagnoses approximately 2000 new MDS cases annually. The US Congress and the Department of Veterans Affairs (VA) have...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171248/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "From service to cells: toxic exposures, myeloid malignancies, and the search for pragmatic solutions for veterans",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171233",
+          "author": "Nicola Potere",
+          "description": "Myeloproliferative neoplasms have long been recognized as a risk factor for venous thromboembolism (VTE). In recent years, clonal hematopoiesis (CH), defined as the detection of somatic myeloid mutations without fulfilling formal criteria for a hematologic malignancy, has been linked to atherosclerotic cardiovascular disease through thrombo-inflammatory mechanisms. Despite the growing recognition of an association between CH and VTE (particularly those involving JAK2 and TET2 genes), questions...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171233/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clones and clots: clonal hematopoiesis in the management of venous thromboembolism",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171227",
+          "author": "Samuel R Taylor",
+          "description": "Modern therapies such as inhibitors of Bruton's tyrosine kinase and B-cell lymphoma 2 have extended survival in chronic lymphocytic leukemia (CLL), but patients often develop therapy resistance and progress to more aggressive disease. Historically, predicting treatment response and overall disease course has relied on a small number of molecular lesions that could be resolved within the dominant clone. However, clinically available molecular assays now can detect hundreds of possible alterations...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171227/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "A clinical perspective on clonal evolution in chronic lymphocytic leukemia",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171221",
+          "author": "Luca Paruzzo",
+          "description": "Chimeric antigen receptor T cell (CAR-T cell) therapy has transformed the treatment of hematologic malignancies, producing durable remissions and long-term survival in an increasing number of patients. As CAR-T cell therapy expands to earlier lines of treatment and new disease indications, optimizing long-term survivorship has become an increasingly important component of patient care. Although early toxicities such as cytokine release syndrome and immune effector cell-associated neurotoxicity...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171221/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171211",
+          "author": "Anne Marie Staehle",
+          "description": "Myeloproliferative neoplasms (MPNs) are heterogeneous clonal disorders driven by excessive proliferation of myeloid cells. Canonical mutations in JAK2, CALR, or MPL occur across MPN subtypes; however, additional mutations may precede or accompany these lesions and influence disease phenotype, persistence, and progression. The detection of JAK2 V617F in individuals with normal blood counts, including in clonal hematopoiesis of indeterminate potential, indicates that acquisition of a driver...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171211/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Mechanisms of clonal persistence and progression in MPN",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43171204",
+          "author": "Kirti Arora",
+          "description": "Clonal hematopoiesis of indeterminate potential (CHIP), defined by somatic mutations in myeloid driver genes at a variant allele frequency ≥2%, commonly affects adults over age 70 and confers nearly a twofold increased risk of atherosclerotic cardiovascular disease and a broad spectrum of thrombotic complications, including venous thromboembolism, pulmonary embolism, chronic thromboembolic pulmonary hypertension, and ischemic stroke. The mechanistic basis for this prothrombotic state converges...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43171204/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Role of inflammasome inhibitors in the intersection of CH and thrombosis",
           "imageUrl": null
         },
         {
@@ -7871,524 +8021,24 @@
           "wordCount": null,
           "title": "Severe Cytopenias Following Radioligand Therapy: A Real-World Analysis",
           "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261022231324&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261021230800&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261020230946&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261019231412&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The triad of vascular ageing: Cellular senescence, inflammaging, and epigenetic remodelling in atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261018230514&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887676",
-          "author": "Siarhei A Dabravolski",
-          "description": "Atherosclerotic cardiovascular disease remains a leading global cause of the cardiovascular mortality burden, yet traditional lipid-centric models fail to explain the residual cardiovascular risk observed in older populations. This review, synthesising contemporary literature from 2020 onwards alongside foundational studies, explores the paradigm shift towards the 'geroscience hypothesis', positing that intrinsic biological ageing of the vascular wall is a potent amplifier and primary driver of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887676/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Triad of Vascular Ageing: Cellular Senescence, Inflammaging, and Epigenetic Remodelling in Atherosclerosis",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42887064",
-          "author": "Amr Ali Mohamed Abdelgawwad El-Sehrawy",
-          "description": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42887064/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261017225211&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42886106",
-          "author": "Yixuan Liu",
-          "description": "CONCLUSIONS: Optimal cardiovascular health is associated with a lower prevalence of CH. Although maintaining ideal cardiovascular health is associated with lower CAD risk in CH carriers, this protective benefit is attenuated compared with noncarriers.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42886106/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of Life's Essential 8 With Clonal Hematopoiesis and Coronary Artery Disease",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42883801",
-          "author": "Anoushka Krishnakumar",
-          "description": "Hereditary autoinflammatory diseases have traditionally been defined as disorders caused by germline mutations in innate immune pathway genes transmitted through Mendelian inheritance, an assumption challenged by the discovery that postzygotic somatic mosaicism can reproduce similar autoinflammatory phenotypes. Aim of the review is to synthesize the mechanistic evidence for somatic and gonadal mosaicism across the major monogenic autoinflammatory diseases and to reassess the adequacy of...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42883801/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "A Mechanistic Framework for Somatic Mosaicism in Autoinflammatory Diseases Beyond Mendelian Inheritance",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42882934",
-          "author": "Tancredi Didier Bazan Russo",
-          "description": "Immune checkpoint inhibitors (ICIs) have transformed the treatment of non-small-cell lung cancer (NSCLC), yet predicting durable benefit and detecting resistance remain major challenges. As immunotherapy expands across disease stages, minimally invasive tools are increasingly needed to monitor response and inform treatment personalization. Liquid biopsy enables serial assessment of circulating tumor DNA (ctDNA) and other blood-based biomarkers, complementing tissue analysis and imaging. This...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42882934/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261016225027&v=2.20.1",
-          "publishedOn": "2026-10-16T10:00:00.000Z",
-          "wordCount": null,
-          "title": "The Dynamic Role of Liquid Biopsy in Patients with Non-Small Cell Lung Cancer Receiving Immune Checkpoint Inhibitors: Emerging Opportunities and Clinical Challenges",
-          "imageUrl": null
         }
       ]
     },
     {
       "title": "#cancer#tumor#evolution#somatic",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs/?limit=15&utm_campaign=pubmed-2&fc=20220608010801",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&v=2.20.2&utm_source=axios&fc=20220608010801&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_medium=rss&ff=20261214071600",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&v=2.20.2&fc=20220608010801&ff=20261215130748&utm_campaign=pubmed-2&utm_source=axios&utm_medium=rss&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs",
       "articles": [
+        {
+          "id": "pubmed:43179892",
+          "author": "João Vitor Caetano Goes",
+          "description": "CONCLUSION: Although molecular classifications and the Molecular International Prognostic Scoring System (IPSS-M) have demonstrated prognostic value across several clinical settings, their calibration and clinical performance across diverse populations remain insufficiently characterized. Harmonized, ancestry-aware studies and independent external validation are needed to clarify the generalizability of genomic classifications and prognostic models.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43179892/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Population diversity in myelodysplastic neoplasm genomics: A critical review of variant architecture, molecular classification, and model transportability",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43179892",
           "author": "João Vitor Caetano Goes",
@@ -8407,6 +8057,16 @@
           "publishedOn": "2026-12-12T11:00:00.000Z",
           "wordCount": null,
           "title": "Population diversity in myelodysplastic neoplasm genomics: A critical review of variant architecture, molecular classification, and model transportability",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43167835",
+          "author": "Maëlle Daunesse",
+          "description": "CONCLUSIONS: Our findings uncover distinct germline and somatic variation patterns that shape mitochondrial genome dynamics during tumour evolution. These results underscore the importance of nuclear-mitochondrial crosstalk in cancer and may help guide mitochondrial-targeted therapeutic strategies.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43167835/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Germline and somatic variation influence nuclear-mitochondrial crosstalk in tumourigenesis",
           "imageUrl": null
         },
         {
@@ -8447,6 +8107,16 @@
           "publishedOn": "2026-12-11T11:00:00.000Z",
           "wordCount": null,
           "title": "Germline and somatic variation influence nuclear-mitochondrial crosstalk in tumourigenesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43159714",
+          "author": "Prarthana Sanjeeva Reddy",
+          "description": "Somatic evolution in cancer is driven by mutations that alter cellular proliferation and survival. Site-specific cancer effect, defined as the scaled selection for a somatic variant from organogenesis to tumor resection, can be estimated from tumor DNA sequence data by comparing observed substitution rates to neutral mutation rates inferred from tissue-specific covariates and trinucleotide mutational signatures. However, use of effect estimates typically requires execution of a replete...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43159714/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": null,
+          "title": "TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types",
           "imageUrl": null
         },
         {
@@ -8497,6 +8167,16 @@
           "publishedOn": "2026-12-09T11:00:00.000Z",
           "wordCount": null,
           "title": "TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43147717",
+          "author": "Amma Asare",
+          "description": "CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43147717/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
           "imageUrl": null
         },
         {
@@ -8567,6 +8247,26 @@
           "publishedOn": "2026-12-07T11:00:00.000Z",
           "wordCount": null,
           "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135724",
+          "author": "Hoa Tran",
+          "description": "The contribution of somatic copy number alterations (CNAs) to breast cancer metastasis remains poorly defined. Using xenografts from nine neoadjuvant-naive triple-negative breast cancers, we studied the fitness of copy number clones from orthotopic tumors to spontaneous metastases. We found strong patient-dependent metastatic site preference, where single-cell whole-genome sequencing revealed that distant metastases most often arose from the minor-prevalence clones in the primary tumors....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135724/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Somatic copy number mutations contribute to fitness in transplantation models of spontaneous human breast cancer metastasis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135457",
+          "author": "Jack M Craig",
+          "description": "INTRODUCTION: Single-cell RNA sequencing (scRNA-seq) simultaneously provides gene-expression profiles and genetic variants from individual cells, creating an opportunity to relate cellular phenotypes to their somatic evolutionary histories. However, delineating genetic types (GTs) from scRNA-seq remains difficult because most bases remain undetected in each cellular genome and are accompanied by false-positive and false-negative base calls.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135457/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
           "imageUrl": null
         },
         {
@@ -8767,6 +8467,26 @@
           "publishedOn": "2026-12-04T11:00:00.000Z",
           "wordCount": null,
           "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43120055",
+          "author": "Rebecca L Eccles",
+          "description": "Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Challenges posed by extrachromosomal DNA in cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115461",
+          "author": "Rabeya Sultana Badhon",
+          "description": "CONCLUSIONS: Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115461/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
           "imageUrl": null
         },
         {
@@ -9037,6 +8757,36 @@
           "publishedOn": "2026-12-01T11:00:00.000Z",
           "wordCount": null,
           "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113998",
+          "author": "Naipeng Hou",
+          "description": "Precision oncology increasingly requires large-animal models that enable spatially and temporally controlled tumor initiation, accommodate complex and evolving mutational landscapes, and remain economically scalable. Here, we develop Editable-Oncopig (EOpig), a heritable, ready-to-use tumor pig platform that integrates conditional oncogenic activation with iterative in vivo somatic genome editing. We engineered a Cre-inducible, all-in-one knock-in cassette encoding...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113998/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113422",
+          "author": "Chien-Hung Shih",
+          "description": "CONCLUSION: These findings suggest that serial ctDNA profiling can capture the molecular evolution of mCRPC under therapeutic pressure, providing a framework for early identification of resistance mechanisms and composite biomarker-based risk stratification. Prospective validation in larger, independent cohorts is required before clinical implementation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113422/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Longitudinal Somatic Mutational Dynamics in ctDNA From Patients With Metastatic Castration-Resistant Prostate Cancer Receiving Androgen Receptor-Directed Therapy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43111270",
+          "author": "Wei Zhao",
+          "description": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43111270/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx",
           "imageUrl": null
         },
         {
@@ -9463,6 +9213,16 @@
           "id": "pubmed:43100547",
           "author": "Srinivas Rajagopalan",
           "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-27T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43100547",
+          "author": "Srinivas Rajagopalan",
+          "description": "Liquid biopsy has transformed our ability to non-invasively interrogate the somatic genome, but its reach has been largely confined to fetal genetics in prenatal testing and tumor genetics in cancer. Clonal mosaicism (CM) pervades non-malignant solid tissues, where somatic driver mutations expand under specific selective pressures and may shape the course of chronic illness. Access to this biology has been limited to invasive tissue biopsies, restricting the field to small cohorts and single...",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43100547/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261214071600&v=2.20.2",
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
@@ -9627,6 +9387,36 @@
           "publishedOn": "2026-11-27T11:00:00.000Z",
           "wordCount": null,
           "title": "Non-invasive detection of tissue clonal mosaicism in chronic disease",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43098782",
+          "author": "Taichi Horino",
+          "description": "A recent multiomic study by Mauri et al. identified placental-like programming and human endogenous retrovirus H expression as characteristics of early-onset colorectal cancer, with potential therapeutic vulnerabilities. These findings also provide opportunities to study how early-life and long-term environmental and lifestyle exposures contribute to carcinogenesis and tumor evolution through genomic, epigenomic, and tumor microenvironment alterations.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43098782/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Placental-like reprogramming: a key early-onset colorectal cancer etiologic/pathogenic phenotype?",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43097163",
+          "author": "Ghezal Dabiry",
+          "description": "CONCLUSION: The pharmacology of this drug class appears to be context-dependent rather than construct-dependent: Clinical benefit appears to depend on disease context, treatment setting and combination strategy, although the relative contributions of these factors remain incompletely established. Rational incorporation into chemotherapy strategy will depend on pharmacogenomic patient selection, ctDNA-anchored pharmacodynamic endpoints, manufacturing timelines that outpace tumour evolution, and...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43097163/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clinical Pharmacology of Personalized mRNA Neoantigen Vaccines in Oncology: Molecular Design, Cellular Disposition and Combination Chemotherapy Strategy",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43092062",
+          "author": "Akbota Aitkulova",
+          "description": "Colorectal cancer (CRC) exhibits substantial genomic heterogeneity across populations, yet patients from Kazakhstan remain markedly underrepresented in large-scale genomic studies. Here, we characterized the somatic mutational landscape of CRC in a cohort from Kazakhstan using targeted next-generation sequencing (NGS) and compared the observed genomic profile with data from the American Association for Cancer Research (AACR) Project Genomics Evidence Neoplasia Information Exchange (GENIE)...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092062/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261215130748&v=2.20.2",
+          "publishedOn": "2026-11-26T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan",
           "imageUrl": null
         },
         {
