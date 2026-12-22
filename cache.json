@@ -210,8 +210,18 @@
     {
       "title": "Clonal Hematopoiesis",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl/?limit=15&utm_campaign=pubmed-2&fc=20220608003622",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&utm_medium=rss&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&v=2.20.2&utm_source=axios&ff=20261220225037&utm_campaign=pubmed-2",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&utm_source=axios&utm_medium=rss&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&ff=20261222002446&v=2.20.2&utm_campaign=pubmed-2&fc=20220608003622",
       "articles": [
+        {
+          "id": "pubmed:43216829",
+          "author": "Shinya Imada",
+          "description": "PURPOSE: Polycythemia vera (PV) is a chronic Philadelphia chromosome-negative myeloproliferative neoplasm (MPN) characterized by clonal hematopoiesis, erythrocytosis, symptom burden, and risk of thrombosis and/or progression to myelofibrosis or acute myeloid leukemia. Standard therapies, including therapeutic phlebotomy, aspirin, and hydroxyurea, control hematocrit and mitigate vascular events but do not selectively modify the underlying clonal disease or prevent progression. Ropeginterferon...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43216829/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-19T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Ropeginterferon alfa-2b as a Potential Disease-Modifying Therapy in Polycythemia Vera: From Molecular Design to Clinical Outcomes",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43216829",
           "author": "Shinya Imada",
@@ -220,6 +230,56 @@
           "publishedOn": "2026-12-19T11:00:00.000Z",
           "wordCount": null,
           "title": "Ropeginterferon alfa-2b as a Potential Disease-Modifying Therapy in Polycythemia Vera: From Molecular Design to Clinical Outcomes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43206915",
+          "author": "Ki Tae Nam",
+          "description": "CONCLUSIONS: In this community-based Korean WGS cohort, CH was present in approximately 3% of participants and showed the expected age gradient, with DNMT3A, TET2, and ASXL1 as the most frequent genes. These findings provide a descriptive population genomic baseline for future longitudinal and variant-curated CH analyses in the JGP.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43206915/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Prevalence and molecular profile of clonal hematopoiesis in a community-based Korean cohort: a cross-sectional analysis of the Jeju Genome Project",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43206696",
+          "author": "Jing Luo",
+          "description": "Myelodysplastic syndromes/neoplasms (MDS) are clonal hematopoietic disorders characterized by ineffective hematopoiesis, cytopenias, and an immunosuppressive bone marrow microenvironment. Although immunogenic cell death (ICD) holds therapeutic promise by activating antitumor immunity, the role of endogenous ICD inducers in MDS pathogenesis and immune evasion remains poorly understood. By integrating methylome and transcriptome analyses of MDS patient samples, we identified PRSS33 as a candidate...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43206696/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "PRSS33 reactivation triggers immunogenic cell death to overcome immunosuppression in myelodysplastic syndromes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43205446",
+          "author": "Muhammad Asim Raza",
+          "description": "Conventional toxicology often measures average injury across cell populations, potentially overlooking differences in internal dose, damage, and regenerative capacity among neighboring cells. Cell competition is a context-dependent, relative-fitness process in which less-fit cells are eliminated or displaced while fitter cells persist or expand. This review proposes cell-competition toxicology as an exposure-centered framework linking xenobiotic-induced cellular heterogeneity to selective cell...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43205446/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cell-Competition Toxicology: Xenobiotic-Induced Fitness Mosaics, Loser-Cell Elimination, and Clonal Tissue Remodeling",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43202073",
+          "author": "Ni Zhang",
+          "description": "The present case report describes a rare case of chronic-phase chronic myeloid leukemia (CML) coexisting with advanced esophageal squamous cell carcinoma (ESCC) in an 82-year-old man. Genetic profiling revealed both a BCR activator of RhoGEF and GTPase::ABL1 (p210) fusion transcript and a Janus kinase 2 V617F mutation, suggestive of complex clonal hematopoiesis. After one cycle of immunochemotherapy, the patient developed marked hematological abnormalities, raising concern for possible...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43202073/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Esophageal squamous cell carcinoma coexisting with chronic myeloid leukemia harboring <em>BCR::ABL1</em> (p210) and <em>JAK2</em> V617F mutations, with a tendency toward crisis following immune checkpoint inhibitor therapy: A case report",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43200579",
+          "author": "Ying Li",
+          "description": "Myeloid clonal haematopoiesis-associated gene mutations (MyM) identify a high-risk subset of adult acute lymphoblastic leukaemia (ALL), but their clinical significance in paediatric ALL remains unclear. We retrospectively studied 302 children with ALL, evaluating the tumour suppressor gene encoding p53 (TP53) mutations separately from MyM. MyM were detected in 19 patients (6.3%), including 15 of 264 (5.7%) with B-cell ALL (B-ALL) and 4 of 38 (10.5%) with T-cell ALL. Among the 264 children with...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43200579/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Myeloid clonal haematopoiesis-associated mutations define a high-risk subset of paediatric B-cell acute lymphoblastic leukaemia",
           "imageUrl": null
         },
         {
@@ -396,6 +456,36 @@
           "id": "pubmed:43199678",
           "author": "Vera Tiedje",
           "description": "BRAF^(V600E)-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43199678/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": null,
+          "title": "TGFbeta blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43195929",
+          "author": "Haoxiang Hu",
+          "description": "Acute ischemic stroke (AIS) produces interacting inflammatory responses in the brain, blood, and peripheral immune organs. This narrative review connects the sources of recruited immune cells, their communication routes, and the molecular interactions that determine injury, repair, and antimicrobial defense. We distinguish de novo myelopoiesis from reservoir release and circulating recruitment, and examine local skull-marrow supply alongside autonomic, vascular, and meningeal lymphatic...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43195929/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Peripheral immunity and central inflammation in acute ischemic stroke: crosstalk, mechanisms, and translational opportunities",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43194199",
+          "author": "Pernille Mygind-Klausen",
+          "description": "CONCLUSION: This case illustrates recurrent SCAD in a patient with no traditional cardiovascular risk factors and a JAK2V617F mutation. The JAK2V617F mutation may represent one of several predisposing genetic factors for SCAD. Further studies are needed to elucidate the role of JAK2V617F and other clonal hematopoiesis-associated mutations in the etiology of SCAD.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43194199/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": null,
+          "title": "JAK2V617F mutation in a patient with recurrent spontaneous coronary artery dissection: a case report",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43199678",
+          "author": "Vera Tiedje",
+          "description": "BRAF^(V600E)-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear....",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43199678/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261220225037&v=2.20.2",
           "publishedOn": "2026-12-16T11:00:00.000Z",
           "wordCount": null,
@@ -540,6 +630,36 @@
           "publishedOn": "2026-12-16T11:00:00.000Z",
           "wordCount": null,
           "title": "JAK2V617F mutation in a patient with recurrent spontaneous coronary artery dissection: a case report",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43192739",
+          "author": "Alessandro Allegra",
+          "description": "CAR-T cell therapy has transformed the management of relapsed or refractory B-cell malignancies, producing deep, durable responses. As survival improves, late adverse events, including secondary myeloid neoplasms, are increasingly recognized. These encompass therapy-related myelodysplastic syndromes, therapy-related AML, and clonal cytopenias with dysplastic or mutational features. Their mechanisms remain incompletely understood, but evidence suggests roles for pre-existing clonal hematopoiesis,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43192739/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-15T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Clonal evolution and marrow vulnerability after CAR T-Cell therapy: Insights into secondary myeloid neoplasms",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43192097",
+          "author": "Samer G Salman",
+          "description": "Background: Deep space missions expose astronauts to mixed-field radiation including high-charge, high-energy particles, that can create cancer and circulatory risks not fully reflected by conventional dosimetry measures. This scoping review synthesized current evidence linking space radiation with oncogenesis, genomic susceptibility, DNA damage, and cardiovascular risk. Methods: A PRISMA-ScR-guided scoping review was performed across Ovid MEDLINE, Embase, Cochrane Central Register of Controlled...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43192097/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-15T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Human Cancer Risk from Space Radiation Beyond Low Earth Orbit: Mechanisms, Evidence, and Countermeasures for Deep Space Exploration",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43191074",
+          "author": "Jaeryuk Kim",
+          "description": "Clonal hematopoiesis (CH) increases the risk of hematologic malignancies and cardiovascular disease. Although CH is age-dependent, it has been linked to cytotoxic cancer therapies and, in adults, to radioactive iodine therapy (RAIT). Its association with RAIT in pediatric thyroid cancer survivors is unclear. We retrospectively analyzed 46 patients with pediatric thyroid cancer (<20 years at diagnosis) treated with surgery alone (n = 21) or surgery plus RAIT (n = 25); 19 patients with prior...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43191074/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-15T11:00:00.000Z",
+          "wordCount": null,
+          "title": "No detectable association between radioactive iodine therapy and clonal hematopoiesis in pediatric thyroid cancer",
           "imageUrl": null
         },
         {
@@ -720,6 +840,36 @@
           "publishedOn": "2026-12-15T11:00:00.000Z",
           "wordCount": null,
           "title": "No detectable association between radioactive iodine therapy and clonal hematopoiesis in pediatric thyroid cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43187864",
+          "author": "A D Kuchevskaia",
+          "description": "The transcription factor Kaiso, encoded by ZBTB33, is considered a potential regulator of clonal hematopoiesis; however, its role in shaping the B-cell receptor (BCR) repertoire remains uncharacterized. In this study, we performed a comparative analysis of immunoglobulin heavy-chain (IGH) repertoires in splenic B220^(+) cells from wild-type and Kaiso-knockout mice at 1, 3, and 6 months of age. Knockout mice at 1 and 3 months of age exhibited an increase in the number of clonotypes and the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43187864/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Effects of Kaiso Knockout on the B-Cell Receptor Repertoire in Mice",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43186556",
+          "author": "Gaku Tanaka",
+          "description": "Mutations associated with clonal hematopoiesis of indeterminate potential (CHIP) are linked to myelodysplastic syndromes (MDS), with TET2 being the most frequently mutated gene. Although previous studies suggest that the NLRP3 inflammasome contributes to erythroid differentiation defects in TET2-deficient cells, direct pharmacological evidence has been lacking. Here, we investigated whether NLRP3 inhibition could ameliorate erythropoietic abnormalities caused by TET2 deficiency. We generated...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43186556/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "NLRP3 inflammasome as a therapeutic target for impaired erythropoiesis associated with TET2 deficiency",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43185216",
+          "author": "Chandan Sanghera",
+          "description": "Relapse after chemotherapy and ASCT for PTCL remains high at 50%, highlighting the need for biomarkers to guide candidate selection and peri-transplant surveillance. Existing MRD assays for PTCL lack the sensitivity and specificity needed for clinical utility, and ctDNA-based monitoring, though sensitive, is confounded by mutations shared with clonal hematopoiesis (CH). To overcome these limitations, we developed an individualized, lineage-informed MRD strategy. We performed WES on diagnostic or...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43185216/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-14T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Cell lineage informed MRD predicts relapse after autologous transplantation in PTCL: Results from PETAL consortium",
           "imageUrl": null
         },
         {
@@ -8451,174 +8601,64 @@
           "wordCount": null,
           "title": "A chronological framework for atherosclerosis: from environmental pressure to clinical disease, with vascular aging as a cross-cutting dimension",
           "imageUrl": null
-        },
-        {
-          "id": "pubmed:42918647",
-          "author": "Juliette E Pearce",
-          "description": "Ribosomopathies reveal how defects in ribosome biogenesis generate lineage-specific hematopoietic phenotypes and create selection pressure that shapes clonal evolution. Using the germline ribosomopathies Diamond-Blackfan anemia and Shwachman-Diamond syndrome to inform a conceptual framework, we examine del(5q) myelodysplastic neoplasm as a paradigmatic acquired ribosomopathy. We propose that disease trajectory is governed not only by the initiating ribosomal defect, but by adaptive responses to...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42918647/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261029001159&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "From ribosomal stress to clonal adaptation: Del(5q) MDS as a paradigmatic acquired ribosomopathy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261029001159&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42918647",
-          "author": "Juliette E Pearce",
-          "description": "Ribosomopathies reveal how defects in ribosome biogenesis generate lineage-specific hematopoietic phenotypes and create selection pressure that shapes clonal evolution. Using the germline ribosomopathies Diamond-Blackfan anemia and Shwachman-Diamond syndrome to inform a conceptual framework, we examine del(5q) myelodysplastic neoplasm as a paradigmatic acquired ribosomopathy. We propose that disease trajectory is governed not only by the initiating ribosomal defect, but by adaptive responses to...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42918647/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261027234933&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": 532,
-          "title": "From ribosomal stress to clonal adaptation: Del(5q) MDS as a paradigmatic acquired ribosomopathy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261027234933&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": 532,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909319",
-          "author": "Zehao Zhao",
-          "description": "CONCLUSIONS: CHIP is an independent risk factor for cardiovascular mortality across all stages of CKM syndrome. Mechanistically, CHIP exacerbates this adverse outcome primarily by driving systemic inflammation, immune dysregulation, and aberrant tissue remodeling.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909319/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261027234933&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": 532,
-          "title": "Association of clonal hematopoiesis of indeterminate potential with cardiovascular mortality in cardiovascular-kidney-metabolic syndrome: a large prospective cohort study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42918647",
-          "author": "Juliette E Pearce",
-          "description": "Ribosomopathies reveal how defects in ribosome biogenesis generate lineage-specific hematopoietic phenotypes and create selection pressure that shapes clonal evolution. Using the germline ribosomopathies Diamond-Blackfan anemia and Shwachman-Diamond syndrome to inform a conceptual framework, we examine del(5q) myelodysplastic neoplasm as a paradigmatic acquired ribosomopathy. We propose that disease trajectory is governed not only by the initiating ribosomal defect, but by adaptive responses to...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42918647/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "From ribosomal stress to clonal adaptation: Del(5q) MDS as a paradigmatic acquired ribosomopathy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909319",
-          "author": "Zehao Zhao",
-          "description": "CONCLUSIONS: CHIP is an independent risk factor for cardiovascular mortality across all stages of CKM syndrome. Mechanistically, CHIP exacerbates this adverse outcome primarily by driving systemic inflammation, immune dysregulation, and aberrant tissue remodeling.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909319/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261026233329&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of clonal hematopoiesis of indeterminate potential with cardiovascular mortality in cardiovascular-kidney-metabolic syndrome: a large prospective cohort study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42918647",
-          "author": "Juliette E Pearce",
-          "description": "Ribosomopathies reveal how defects in ribosome biogenesis generate lineage-specific hematopoietic phenotypes and create selection pressure that shapes clonal evolution. Using the germline ribosomopathies Diamond-Blackfan anemia and Shwachman-Diamond syndrome to inform a conceptual framework, we examine del(5q) myelodysplastic neoplasm as a paradigmatic acquired ribosomopathy. We propose that disease trajectory is governed not only by the initiating ribosomal defect, but by adaptive responses to...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42918647/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "From ribosomal stress to clonal adaptation: Del(5q) MDS as a paradigmatic acquired ribosomopathy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909319",
-          "author": "Zehao Zhao",
-          "description": "CONCLUSIONS: CHIP is an independent risk factor for cardiovascular mortality across all stages of CKM syndrome. Mechanistically, CHIP exacerbates this adverse outcome primarily by driving systemic inflammation, immune dysregulation, and aberrant tissue remodeling.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909319/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261025230143&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of clonal hematopoiesis of indeterminate potential with cardiovascular mortality in cardiovascular-kidney-metabolic syndrome: a large prospective cohort study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42918647",
-          "author": "Juliette E Pearce",
-          "description": "Ribosomopathies reveal how defects in ribosome biogenesis generate lineage-specific hematopoietic phenotypes and create selection pressure that shapes clonal evolution. Using the germline ribosomopathies Diamond-Blackfan anemia and Shwachman-Diamond syndrome to inform a conceptual framework, we examine del(5q) myelodysplastic neoplasm as a paradigmatic acquired ribosomopathy. We propose that disease trajectory is governed not only by the initiating ribosomal defect, but by adaptive responses to...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42918647/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "From ribosomal stress to clonal adaptation: Del(5q) MDS as a paradigmatic acquired ribosomopathy",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909319",
-          "author": "Zehao Zhao",
-          "description": "CONCLUSIONS: CHIP is an independent risk factor for cardiovascular mortality across all stages of CKM syndrome. Mechanistically, CHIP exacerbates this adverse outcome primarily by driving systemic inflammation, immune dysregulation, and aberrant tissue remodeling.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909319/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261024230202&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of clonal hematopoiesis of indeterminate potential with cardiovascular mortality in cardiovascular-kidney-metabolic syndrome: a large prospective cohort study",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909949",
-          "author": "Xia Jiang",
-          "description": "Genomic instability and immune escape are linked features of hematologic malignancies, but the mechanisms that allow malignant cells to tolerate persistent nuclear and genotoxic stress while avoiding damaging DNA-sensing responses remain incompletely defined. Barrier-to-autointegration factor 1 (BANF1) is a small DNA-binding protein that bridges chromatin, couples it to nuclear-envelope proteins, supports postmitotic nuclear assembly and rupture repair, modulates several DNA-damage-response...",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909949/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "BANF1 at the crossroads of genome stability and innate immunity: emerging implications for hematologic malignancies",
-          "imageUrl": null
-        },
-        {
-          "id": "pubmed:42909319",
-          "author": "Zehao Zhao",
-          "description": "CONCLUSIONS: CHIP is an independent risk factor for cardiovascular mortality across all stages of CKM syndrome. Mechanistically, CHIP exacerbates this adverse outcome primarily by driving systemic inflammation, immune dysregulation, and aberrant tissue remodeling.",
-          "link": "https://pubmed.ncbi.nlm.nih.gov/42909319/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1TSNW3JJ2DCkNHmqtItKm189ayyfigsz0lfhc8yQ7h2yfXzYrl&fc=20220608003622&ff=20261023230721&v=2.20.1",
-          "publishedOn": "2026-10-23T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Association of clonal hematopoiesis of indeterminate potential with cardiovascular mortality in cardiovascular-kidney-metabolic syndrome: a large prospective cohort study",
-          "imageUrl": null
         }
       ]
     },
     {
       "title": "#cancer#tumor#evolution#somatic",
       "feedUrl": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs/?limit=15&utm_campaign=pubmed-2&fc=20220608010801",
-      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&utm_medium=rss&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&v=2.20.2&ff=20261220225037&utm_campaign=pubmed-2&utm_source=axios",
+      "siteUrl": "https://pubmed.ncbi.nlm.nih.gov/rss-feed/?feed_id=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&utm_source=axios&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&ff=20261222002446&v=2.20.2&fc=20220608010801&utm_medium=rss&utm_campaign=pubmed-2",
       "articles": [
+        {
+          "id": "pubmed:43222487",
+          "author": "Alessandro Laganà",
+          "description": "INTRODUCTION: Myeloproliferative neoplasms (MPNs) are clonal hematological malignancies driven by somatic mutations that disrupt hematopoietic stem cell (HSC) regulation and remodel the bone marrow (BM) microenvironment. While preclinical models have been essential for understanding disease biology and developing targeted therapies, their ability to predict clinically meaningful outcomes remains limited.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43222487/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-21T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Preclinical models in Myeloproliferative neoplasms: current state and future directions toward improved clinical translation",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43206568",
+          "author": "Yuwei Zhang",
+          "description": "Somatic structural variants (SVs) play a crucial role in tumor development and evolution, yet their identification remains challenging, partly due to limitations in current reference genomes. Here we present a systematic evaluation of diploid donor-specific assemblies (DSAs)-generated based on hybrid long-read sequencing data-as the reference genome for detecting somatic SVs. We analyzed six tumor-normal cell line pairs, using the EchoSV tool we developed to consolidate haplotype-based SVs into...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43206568/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43204576",
+          "author": "Krishna Dasari",
+          "description": "The mutagenic effects of tobacco smoke are well-reported. However, tobacco smoke also likely alters the somatic selective pressures that drive lung cancer evolution, and these altered pressures have never been quantified nor compared to the oncogenic effects of tobacco-induced mutagenesis. This comparison is necessary for prediction of targeted therapy efficacy given exposure history. Here, we estimated background mutation rates, somatic selection, and selective epistasis for 21 driver genes in...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43204576/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Tobacco smoke alters the trajectory of lung adenocarcinoma evolution via effects on somatic selection and epistasis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43204528",
+          "author": "Jeffrey D Mandell",
+          "description": "Cholangiocarcinoma encompasses treatment-resistant malignancies of the intrahepatic, perihilar, and distal biliary tract. Sequencing studies have identified recurrent somatic mutations. However, their relative contributions to tumorigenesis remain unclear. We estimated somatic mutation rates and modeled selection on drivers at the levels of variants, genes, and pathway-embedded gene sets in 1,205 tumors. High-effect mutations in canonical drivers (e.g., KRAS, BRAF, IDH1) co-occurred with rarer,...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43204528/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "From mutagens to mechanisms: Mapping mutational sources and selective pressures in intrahepatic and other cholangiocarcinomas",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43203097",
+          "author": "Melissa Boneta Davis",
+          "description": "Hormone-dependent cancers, including breast, prostate, endometrial, and ovarian cancers, exhibit differences in incidence, molecular characteristics, and treatment outcomes across diverse populations. These patterns reflect complex interactions among environmental exposures, social determinants of health, healthcare access, tumor biology, and potentially inherited genetic variation. Understanding the contribution of genetic variation to these outcomes requires genomic reference frameworks that...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43203097/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Towards Inclusive Genomics: The Application of the Human Pangenome Reference in Hormone-Dependent Cancer Discovery",
+          "imageUrl": null
+        },
         {
           "id": "pubmed:43206568",
           "author": "Yuwei Zhang",
@@ -8753,6 +8793,16 @@
           "id": "pubmed:43179892",
           "author": "João Vitor Caetano Goes",
           "description": "CONCLUSION: Although molecular classifications and the Molecular International Prognostic Scoring System (IPSS-M) have demonstrated prognostic value across several clinical settings, their calibration and clinical performance across diverse populations remain insufficiently characterized. Harmonized, ancestry-aware studies and independent external validation are needed to clarify the generalizability of genomic classifications and prognostic models.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43179892/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-12T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Population diversity in myelodysplastic neoplasm genomics: A critical review of variant architecture, molecular classification, and model transportability",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43179892",
+          "author": "João Vitor Caetano Goes",
+          "description": "CONCLUSION: Although molecular classifications and the Molecular International Prognostic Scoring System (IPSS-M) have demonstrated prognostic value across several clinical settings, their calibration and clinical performance across diverse populations remain insufficiently characterized. Harmonized, ancestry-aware studies and independent external validation are needed to clarify the generalizability of genomic classifications and prognostic models.",
           "link": "https://pubmed.ncbi.nlm.nih.gov/43179892/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261220225037&v=2.20.2",
           "publishedOn": "2026-12-12T11:00:00.000Z",
           "wordCount": null,
@@ -8837,6 +8887,16 @@
           "publishedOn": "2026-12-12T11:00:00.000Z",
           "wordCount": null,
           "title": "Population diversity in myelodysplastic neoplasm genomics: A critical review of variant architecture, molecular classification, and model transportability",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43167835",
+          "author": "Maëlle Daunesse",
+          "description": "CONCLUSIONS: Our findings uncover distinct germline and somatic variation patterns that shape mitochondrial genome dynamics during tumour evolution. These results underscore the importance of nuclear-mitochondrial crosstalk in cancer and may help guide mitochondrial-targeted therapeutic strategies.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43167835/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-11T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Germline and somatic variation influence nuclear-mitochondrial crosstalk in tumourigenesis",
           "imageUrl": null
         },
         {
@@ -8947,6 +9007,16 @@
           "publishedOn": "2026-12-11T11:00:00.000Z",
           "wordCount": null,
           "title": "Germline and somatic variation influence nuclear-mitochondrial crosstalk in tumourigenesis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43159714",
+          "author": "Prarthana Sanjeeva Reddy",
+          "description": "Somatic evolution in cancer is driven by mutations that alter cellular proliferation and survival. Site-specific cancer effect, defined as the scaled selection for a somatic variant from organogenesis to tumor resection, can be estimated from tumor DNA sequence data by comparing observed substitution rates to neutral mutation rates inferred from tissue-specific covariates and trinucleotide mutational signatures. However, use of effect estimates typically requires execution of a replete...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43159714/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": null,
+          "title": "TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types",
           "imageUrl": null
         },
         {
@@ -9067,6 +9137,16 @@
           "publishedOn": "2026-12-09T11:00:00.000Z",
           "wordCount": null,
           "title": "TCGA cancer effect size tracks: UCSC genome browser tracks for somatic variant selection across 20 cancer types",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43147717",
+          "author": "Amma Asare",
+          "description": "CONCLUSIONS: In ovarian cancer, tMNs following PARPi therapy were associated with germline BRCA1 mutations, recurrent disease treatment, greater chemotherapy exposure, and lower platelet nadirs. These findings support prospective evaluation of risk-adapted surveillance and candidate biomarkers of tMN evolution.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43147717/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
           "imageUrl": null
         },
         {
@@ -9207,6 +9287,26 @@
           "publishedOn": "2026-12-07T11:00:00.000Z",
           "wordCount": null,
           "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135724",
+          "author": "Hoa Tran",
+          "description": "The contribution of somatic copy number alterations (CNAs) to breast cancer metastasis remains poorly defined. Using xenografts from nine neoadjuvant-naive triple-negative breast cancers, we studied the fitness of copy number clones from orthotopic tumors to spontaneous metastases. We found strong patient-dependent metastatic site preference, where single-cell whole-genome sequencing revealed that distant metastases most often arose from the minor-prevalence clones in the primary tumors....",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135724/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Somatic copy number mutations contribute to fitness in transplantation models of spontaneous human breast cancer metastasis",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43135457",
+          "author": "Jack M Craig",
+          "description": "INTRODUCTION: Single-cell RNA sequencing (scRNA-seq) simultaneously provides gene-expression profiles and genetic variants from individual cells, creating an opportunity to relate cellular phenotypes to their somatic evolutionary histories. However, delineating genetic types (GTs) from scRNA-seq remains difficult because most bases remain undetected in each cellular genome and are accompanied by false-positive and false-negative base calls.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43135457/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": null,
+          "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
           "imageUrl": null
         },
         {
@@ -9547,6 +9647,26 @@
           "publishedOn": "2026-12-04T11:00:00.000Z",
           "wordCount": null,
           "title": "De novo transformer modeling improves recovery of genetic cell types from sparse single-cell RNA sequencing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43120055",
+          "author": "Rebecca L Eccles",
+          "description": "Chromosomes are the predominant physical unit for human genetic inheritance. However, extrachromosomal DNA (ecDNA), another form of DNA residing within the nucleus but independent of chromosomes, has emerged as a major driver of cancer pathogenesis. ecDNAs harbor oncogenes, immunomodulatory genes and gene regulatory elements in cancer cells. ecDNAs are highly accessible to the transcriptional machinery, driving elevated oncogene expression. ecDNAs lack centromeres and thus do not follow the...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43120055/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Challenges posed by extrachromosomal DNA in cancer",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43115461",
+          "author": "Rabeya Sultana Badhon",
+          "description": "CONCLUSIONS: Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43115461/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
           "imageUrl": null
         },
         {
@@ -9957,6 +10077,26 @@
           "publishedOn": "2026-12-01T11:00:00.000Z",
           "wordCount": null,
           "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113998",
+          "author": "Naipeng Hou",
+          "description": "Precision oncology increasingly requires large-animal models that enable spatially and temporally controlled tumor initiation, accommodate complex and evolving mutational landscapes, and remain economically scalable. Here, we develop Editable-Oncopig (EOpig), a heritable, ready-to-use tumor pig platform that integrates conditional oncogenic activation with iterative in vivo somatic genome editing. We engineered a Cre-inducible, all-in-one knock-in cassette encoding...",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113998/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing",
+          "imageUrl": null
+        },
+        {
+          "id": "pubmed:43113422",
+          "author": "Chien-Hung Shih",
+          "description": "CONCLUSION: These findings suggest that serial ctDNA profiling can capture the molecular evolution of mCRPC under therapeutic pressure, providing a framework for early identification of resistance mechanisms and composite biomarker-based risk stratification. Prospective validation in larger, independent cohorts is required before clinical implementation.",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43113422/?utm_source=axios&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HuCGFZSJIJipW3YKC8lKs0LOntnvC4VTlDPv37z3kpJCsGYKs&fc=20220608010801&ff=20261222002446&v=2.20.2",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Longitudinal Somatic Mutational Dynamics in ctDNA From Patients With Metastatic Castration-Resistant Prostate Cancer Receiving Androgen Receptor-Directed Therapy",
           "imageUrl": null
         },
         {
